@@ -1,5 +1,5 @@
 Welcome to the chartdldr_pi wiki!
 
 User documentation
-- New OpenCPN user
-- Existing OpenCPN user
+- [User-Documentation-for-new-OpenCPN-user](New OpenCPN user)
+- [User-Documentation-for-existing-OpenCPN-user](Existing OpenCPN user)
