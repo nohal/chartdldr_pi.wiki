@@ -12,15 +12,15 @@ Once the "Add" button settings for source Catalog and destination directory have
 The bottom section has the "List of Charts" for the highlighted "Chart Catalog" in the upper window. Specific charts can be selected for "Download" by checking the boxes or right moust click in the bottom window area and selecting an appropriate action.
 Let's step through this to see how it works.
 
-![Add New Predefined Chart Source](2-Add-New-Predefined-Chart-Source.png)
+![Add New Predefined Chart Source](http://tgp-architects.com/2-Add-New-Predefined-Chart-Source.png)
 ## 2. Add New Predefined Chart Source
 Select "Add" button, then select a "Predefined" Catalog from the Catalog dropdown menu.You may scroll to the bottom and observe, but for learning purposes, pick thee first one "US RNC Region 02". Hit enter to select.
 
-![OK Predefined Chart Directory Set Automatically](3-OK-Predefined-Chart-Directory-Set-Automatically.png)
+![OK Predefined Chart Directory Set Automatically](http://tgp-architects.com/3-OK-Predefined-Chart-Directory-Set-Automatically.png)
 ## 3. OK Predefined Chart Directory Set Automatically
 Since the "Predefined" radio button is selected, the Name and URL and destination chart directory are predetermined. Just continue with "OK". Note that a "..Charts/RNC/US_Region 02" directory is created. For Windows users, the predefined Chart directory will be under ProgramData/OpenCpn adjacent to other Opencpn data.
 
-![OK Predefined Chart Directory Set Automatically](4-OK-Predefined-Chart-Dir-Set-Automatically-frame.png)
+![OK Predefined Chart Directory Set Automatically](http://tgp-architects.com/4-OK-Predefined-Chart-Dir-Set-Automatically-frame.png)
 ## 4. OK Predefined Chart Directory Set Automatically
 This is a closer view of the menu for better inspection.
 
@@ -28,36 +28,36 @@ This is a closer view of the menu for better inspection.
 ## 5. Catalog Entered
 Here the "RNC_Catalog_02_Region.." has been entered into the top window. The catalog "Add" date is shown, and by pulling out the Options window you can see the full destination pathname.  Next you must highlight the Catalog, so that "Update" button becomes active.
 
-![Chart List Updated Charts checked](6-Chart-List-Updated-Charts-checked.png)
+![Chart List Updated Charts checked](http://tgp-architects.com/6-Chart-List-Updated-Charts-checked.png)
 ## 6. Chart List Updated and Charts checked
 When the "Update" Button to the right of the upper window is selected, the Chart List below will be freshly populated. window. Select the top three charts for "Newport", "Approaches to New York" and "Cape Sable". Hit "Download Selected Charts" Now several download windows may pop up as these charts are downloaded.
 
-![Downloading Charts](7-Downloading-Charts.png)
+![Downloading Charts](http://tgp-architects.com/7-Downloading-Charts.png)
 ## 7. Downloading Charts
 Downloading...multiple charts can take quite awhile.
 
-![Downloading Charts](8-Downloading-Charts.png)
+![Downloading Charts](http://tgp-architects.com/8-Downloading-Charts.png)
 ## 8. Downloading Charts
 Downloading can be as simple as that with Chartdldr, however you will find that there is more to learn about downloading and using charts, because you need to setup Directory pointers to your chart folders and to define Chart Groups and add folders to the groups. This is described in the OpenCPN manual more completely.
 
-![Three charts downloaded with show local files](9-Three-charts-downloaded-with-show-local-files.png)
+![Three charts downloaded with show local files](http://tgp-architects.com/9-Three-charts-downloaded-with-show-local-files.png)
 ## 9. Three charts downloaded with "Show local files" Menu
 Here the first three charts are shown "Up to Date" and the button "Show Local Files" has been pressed to cause the Destination Folder to open in a separate window.
 Right Mouse Click in Chart Window will open a selector window with choices for "Select all","Select none", "Select new", "Select update", "Invert selection". The user can use these tools as appropriate.
 We have downloaded three "US_RNC_Region_02" (raster) charts by "Adding" the Region 02 Catalog to the top window, "Updating" it to show the List of Charts below, then selecting some charts and "Downloading". Now we are going to do the same thing for US_ENC_Region_02 Charts (Vector charts) again, "Adding" a new Catalog, using "Predefined" radio button.
 
-![ENC Add New Predefined Chart Source](10-ENC-Add-New-Predefined-Chart-Source.png)
+![ENC Add New Predefined Chart Source](http://tgp-architects.com/10-ENC-Add-New-Predefined-Chart-Source.png)
 ## 10. ENC Add New Predefined Chart Source
 Hit "Add" in the upper window area, select US_ENC_Region_02 from the dropdown Catalog menu. Again the Name, URL and Chart Directory are Predefined. You just need to hit "OK". Then highlight "US_ENC_Region_02" and hit "Update" and the new charts in that catalog appear in the lower window.
 
-![ENC Chart List Updated Charts checked](11-ENC-Chart-List-Updated-Charts-checked.png)
+![ENC Chart List Updated Charts checked](http://tgp-architects.com/11-ENC-Chart-List-Updated-Charts-checked.png)
 ## 11. ENC Chart List Updated Charts checked
 Now select several charts with your mouse or by using right click. Then select "Download selected Charts" and the Chartdownloader will start progressively downloading. If there is a chart which fails, uncheck it, download and theen try downloading the problem chart.
 
-![Download Selected Charts](12-Download-Selected-Charts.png)
+![Download Selected Charts](http://tgp-architects.com/12-Download-Selected-Charts.png)
 12. Download Selected Charts
 Downloading .... If there is a chart which fails, uncheck it, restart download and then try downloading the problem chart.
 
-![Add New Custom Catalog](13-Add-New-Custom-Catalog.png)
+![Add New Custom Catalog](http://tgp-architects.com/13-Add-New-Custom-Catalog.png)
 ## 13 Add New Custom Catalog
 "Add" new "Custom" (radio button) Chart Catalog. Note that the Name, URL and Chart directory are completed manually. The browse window for selection of the destination directory is shown. The rest of the custom operation is very similar to "predefined" operation, however note that the URL and Destination directories have to be selected very carefully.
