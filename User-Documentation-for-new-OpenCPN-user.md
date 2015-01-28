@@ -9,7 +9,7 @@ Purpose: Chartdldr Plugin provides easy access to:
 * Integrates with the Options > Chart selection as a Chart Downloader Tab.
 * Provide a means for users to extend the free chart sources as they are found. 
 
-Requirements: To use this plugin you must have OpenCPN running and a good internet connection that is active. Since you will be downloading megabytes of charts it is best to have a good connection. Poor or interrupted internet connections will create more trouble messages.
+Requirements: To use this plugin you must have OpenCPN running and a good internet connection. Since you may be downloading many megabytes of charts it is best to do this with a good connection, hardwired ethernet is best. Poor or interrupted internet connections will create frustration and more trouble messages and there is very little we can do to help you in this situation.
  
 Download the Plugin: You will find the plugin available for download here where you will find instructions for your OS.After downloading and installing the plugin, restart OpenCPN and select Options > Charts > Chart Downloader Tab, which is the plugin. There will be no icon.
 
