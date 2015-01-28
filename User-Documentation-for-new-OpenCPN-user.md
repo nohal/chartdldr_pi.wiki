@@ -16,11 +16,11 @@ Let's step through this to see how it works.
 ## 2. Add New Predefined Chart Source
 Select "Add" button, then select a "Predefined" Catalog from the Catalog dropdown menu.You may scroll to the bottom and observe, but for learning purposes, pick thee first one "US RNC Region 02". Hit enter to select.
 
-![OK Predefined Chart Directory Set Automatically](http://tgp-architects.com/3-OK-Predefined-Chart-Directory-Set-Automatically.png)
+![OK Predefined Chart Directory is Set Automatically](http://tgp-architects.com/3-OK-Predefined-Chart-Directory-Set-Automatically.png)
 ## 3. OK Predefined Chart Directory Set Automatically
 Since the "Predefined" radio button is selected, the Name and URL and destination chart directory are predetermined. Just continue with "OK". Note that a "..Charts/RNC/US_Region 02" directory is created. For Windows users, the predefined Chart directory will be under ProgramData/OpenCpn adjacent to other Opencpn data.
 
-![OK Predefined Chart Directory Set Automatically](http://tgp-architects.com/4-OK-Predefined-Chart-Dir-Set-Automatically-frame.png)
+![OK Predefined Chart Directory is Set Automatically](http://tgp-architects.com/4-OK-Predefined-Chart-Dir-Set-Automatically-frame.png)
 ## 4. OK Predefined Chart Directory Set Automatically
 This is a closer view of the menu for better inspection.
 
