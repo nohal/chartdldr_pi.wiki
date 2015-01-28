@@ -55,7 +55,7 @@ Hit "Add" in the upper window area, select US_ENC_Region_02 from the dropdown Ca
 Now select several charts with your mouse or by using right click. Then select "Download selected Charts" and the Chartdownloader will start progressively downloading. If there is a chart which fails, uncheck it, download and theen try downloading the problem chart.
 
 ![Download Selected Charts](http://tgp-architects.com/12-Download-Selected-Charts.png)
-12. Download Selected Charts
+##12. Download Selected Charts
 Downloading .... If there is a chart which fails, uncheck it, restart download and then try downloading the problem chart.
 
 ![Add New Custom Catalog](http://tgp-architects.com/13-Add-New-Custom-Catalog.png)
