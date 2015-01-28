@@ -14,7 +14,7 @@
 </head>
 
 <body>
-<h1>User Documentation for existing OpenCPN user</h1>
+<h1>User Documentation for New OpenCPN user</h1>
 
 <p>Requirements: To use this plugin you must have OpenCPN running and a good internet connection that is active. Since you will be downloading megabytes of charts it is best to have a good connection. Poor or interrupted internet connections will create more trouble messages. </p> 
  
