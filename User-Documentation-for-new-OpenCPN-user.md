@@ -1,7 +1,7 @@
 # User Documentation for New OpenCPN user
 
 Purpose: Chartdldr Plugin provides easy access to: 
-* Free chart sources of RNC (raster) and ENC (s-57 vector) Charts through "Catalogs" (xml format) 
+* Free chart sources of RNC (raster) and ENC (s-57 vector) Charts through "Catalogs" formatted as xml files. 
 * Store Source Catalogs and list and "Update" individual charts and url locations
 * Permit selection of charts
 * Provide easy download capability to "predefined" and "custom" destination chart folders. 
