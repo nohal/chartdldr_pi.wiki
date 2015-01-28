@@ -1,8 +1,14 @@
 # User Documentation for New OpenCPN user
 
+Purpose: Chartdldr Plugin provides easy access 
+###To free sources of RNC (raster) and ENC (s-57 vector) Charts through "Catalogs" (xml format) 
+###The Source Catalogs list individual charts and url locations
+###Permit selection of charts and easy download capability to "predefined" and "custom" destination chart folders. 
+###It integrates with the Options > Chart selection as a Chart Downloader Tab. 
+
 Requirements: To use this plugin you must have OpenCPN running and a good internet connection that is active. Since you will be downloading megabytes of charts it is best to have a good connection. Poor or interrupted internet connections will create more trouble messages.
  
-Download the Plugiin: You will find the plugin available for download here where you will find instructions for your OS.After downloading and installing the plugin, restart OpenCPN and select Options > Charts > Chart Downloader Tab, which is the plugin. There will be no icon.
+Download the Plugin: You will find the plugin available for download here where you will find instructions for your OS.After downloading and installing the plugin, restart OpenCPN and select Options > Charts > Chart Downloader Tab, which is the plugin. There will be no icon.
 
 ![Chart Downloader Tab](http://tgp-architects.com/1-Chart-Downloader-Tab.png)
 ## 1. Chart Downloader Tab
