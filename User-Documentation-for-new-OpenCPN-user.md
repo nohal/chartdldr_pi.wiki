@@ -24,7 +24,7 @@ Since the "Predefined" radio button is selected, the Name and URL and destinatio
 ## 4. OK Predefined Chart Directory Set Automatically
 This is a closer view of the menu for better inspection.
 
- <img src="5-Catalog-Entered.png" alt="Catalog Entered"  width="550" >
+![Catalog Entered](http://tgp-architects.com/5-Catalog-Entered.png)
 ## 5. Catalog Entered
 Here the "RNC_Catalog_02_Region.." has been entered into the top window. The catalog "Add" date is shown, and by pulling out the Options window you can see the full destination pathname.  Next you must highlight the Catalog, so that "Update" button becomes active.
 
