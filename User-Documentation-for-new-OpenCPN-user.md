@@ -4,7 +4,7 @@ Requirements: To use this plugin you must have OpenCPN running and a good intern
  
 Download the Plugiin: You will find the plugin available for download here where you will find instructions for your OS.After downloading and installing the plugin, restart OpenCPN and select Options > Charts > Chart Downloader Tab, which is the plugin. There will be no icon.
 
-![Chart Downloader Tab](1-Chart-Downloader-Tab.png)
+![![Chart Downloader Tab](http://tgp-architects.com/1-Chart-Downloader-Tab.png)](1-Chart-Downloader-Tab.png)
 ## 1. Chart Downloader Tab
 Overview: This screen has two sections.
 The top section is for Chart Catalogs which are retrieved from sources on the internet using the "Add" button.
