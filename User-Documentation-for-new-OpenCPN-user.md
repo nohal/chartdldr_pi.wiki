@@ -1,6 +1,6 @@
 # User Documentation for New OpenCPN user
 
-Purpose: Chartdldr Plugin provides easy access to: 
+**Purpose: **Chartdldr Plugin provides easy access to: 
 * Charts for new users.
 * Free chart sources of RNC (raster) and ENC (s-57 vector) Charts through "Catalogs" formatted as xml files. 
 * Store Source Catalogs and list and "Update" individual charts and url locations
@@ -9,9 +9,9 @@ Purpose: Chartdldr Plugin provides easy access to:
 * Integrates with the Options > Chart selection as a Chart Downloader Tab.
 * Provide a means for users to extend the free chart sources as they are found. 
 
-Requirements: To use this plugin you must have OpenCPN running and a good internet connection. Since you may be downloading many megabytes of charts it is best to do this with a good connection, hardwired ethernet is best. Poor or interrupted internet connections will create frustration and more trouble messages and there is very little we can do to help you in this situation.
+**Requirements:** To use this plugin you must have OpenCPN running and a good internet connection. Since you may be downloading many megabytes of charts it is best to do this with a good connection, hardwired ethernet is best. Poor or interrupted internet connections will create frustration and more trouble messages and there is very little we can do to help you in this situation.
  
-Download the Plugin: You will find the plugin available for download here where you will find instructions for your OS.After downloading and installing the plugin, restart OpenCPN and select Options > Charts > Chart Downloader Tab, which is the plugin. There will be no icon.
+**Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS.After downloading and installing the plugin, restart OpenCPN and select Options > Charts > Chart Downloader Tab, which is the plugin. There will be no icon.
 
 ![Chart Downloader Tab]
 (https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/1-Chart-Downloader-Tab.png)
