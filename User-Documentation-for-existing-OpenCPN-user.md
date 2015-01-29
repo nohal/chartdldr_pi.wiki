@@ -1,22 +1,25 @@
 User Documentation for existing OpenCPN users
 
 ### 1. Predefined" Directory Structure
-There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows the charts are always placed in  > C:\\ProgramData\\opencpn\\Charts
+There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows the charts are always placed in 
 
-with RNC (Raster BSB)  and ENC (Vector) charts being placed in subdirectories below "Charts". The "Predefined" Chart Catalog generally always uses this path: C:\\ProgramData\\opencpn\\Charts
+`C:\\ProgramData\\opencpn\\Charts`
+
+with RNC (Raster BSB) and ENC (Vector) charts being placed in subdirectories below "Charts". The "Predefined" Chart Catalog generally always uses this path: C:\\ProgramData\\opencpn\\Charts
 
 ### 2. Why locate the main Chart Folder at C:\\ProgramData\\opencpn\\Charts?
 This location makes a considerable amount of sense for most users, because all the data associated with Opencpn, Plugins, Routes and Tracks, navobj.xml's are generally located under the next directory up
- > C:\\ProgramData\\opencpn 
+
+`C:\\ProgramData\\opencpn `
+
 which makes a backup of all Opencpn settings and user and plugin data quite easy. The program itself resides elsewhere.
 
-### 3. What is my OpenCPN Chart Directory Structure?
+### 3. What is my current OpenCPN Chart Directory Structure?
+The key to this is looking into your Opencpn.ini file
 
+`C:\ProgramData\opencpn\opencpn.ini`
 
-
-
-
-The key to this is looking in your Opencpn.ini file (C:\ProgramData\opencpn\opencpn.ini) with a good Text Editor such as Note++. A Summary Example follows:
+with a good Text Editor such as Note++. A Summary Example follows:
 > [ChartDirectories]
 > ChartDir1=C:\\Data-Dart\\Chart^
 > ChartDir10=C:\\Data-Dart\\Chart\\BSB_ROOT^3833189796959
