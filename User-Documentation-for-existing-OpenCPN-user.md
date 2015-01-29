@@ -11,7 +11,7 @@ with RNC (Raster BSB) and ENC (Vector) charts being placed in subdirectories bel
 
 `C:\\ProgramData\\opencpn\\Charts`
 
-This location makes a considerable amount of sense for most users, because all the data associated with Opencpn, Plugins, Routes and Tracks, navobj.xml's are generally located under the next directory up
+This location makes a considerable sense for most users, because all the data associated with Opencpn, Plugins, Routes and Tracks, navobj.xml's are generally located under the next directory up
 
 `C:\\ProgramData\\opencpn `
 
@@ -23,7 +23,8 @@ The key to this is looking into your Opencpn.ini file
 `C:\ProgramData\opencpn\opencpn.ini`
 
 with a good Text Editor such as Note++. A Summary Example follows:
-``[ChartDirectories]```
+
+``[ChartDirectories]``
 ``ChartDir1=C:\\Data-Dart\\Chart^``
 ``ChartDir2=C:\\Data-Dart\\Chart\\BSB_ROOT^3833189796959``
 ``ChartDir3=C:\\Data-Dart\\Chart\\BSB_ROOT\\02Region^549570326830``
