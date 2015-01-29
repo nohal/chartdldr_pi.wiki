@@ -1,6 +1,6 @@
 # User Documentation for New OpenCPN user
 
-**Purpose: **Chartdldr Plugin provides easy access to: 
+**Purpose:** Chartdldr Plugin provides easy access to: 
 * Charts for new users.
 * Free chart sources of RNC (raster) and ENC (s-57 vector) Charts through "Catalogs" formatted as xml files. 
 * Store Source Catalogs and list and "Update" individual charts and url locations
@@ -15,7 +15,7 @@
 
 ![Chart Downloader Tab]
 (https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/1-Chart-Downloader-Tab.png)
-## 1. Chart Downloader Tab
+### 1. Chart Downloader Tab
 Overview: This screen has two sections.
 The top section is for Chart Catalogs which are retrieved from sources on the internet using the "Add" button.
 Once the "Add" button settings for source Catalog and destination directory have been accepted the Catalog will appear in the upper window. Selection of "Update" button will prompt the new Catalog to query for a current List of Charts (xml file) which will appear in the lower window.
@@ -25,7 +25,7 @@ Let's step through this to see how it works.
 ![Add New Predefined Chart Source]
 (https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/2-Add-New-Predefined-Chart-Source.png)
 
-## 2. Add New Predefined Chart Source
+### 2. Add New Predefined Chart Source
 Select "Add" button, then select a "Predefined" Catalog from the Catalog dropdown menu.You may scroll to the bottom and observe, but for learning purposes, pick thee first one "US RNC Region 02". Hit enter to select.
 
 ![OK Predefined Chart Directory is Set Automatically]
