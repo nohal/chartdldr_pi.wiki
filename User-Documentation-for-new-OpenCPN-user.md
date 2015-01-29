@@ -64,7 +64,7 @@ Hit "**Add"** in the upper window area, select US_ENC_Region_02 from the dropdow
 
 ![ENC Chart List Updated Charts checked](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/11-ENC-Chart-List-Updated-Charts-checked.png)
 ### 11. ENC Chart List Updated Charts checked
-Now select several charts with your mouse or by using right click. Then select "**Download selected Charts**" and the Chartdownloader will start progressively downloading. If there is a chart which fails, uncheck it, download and theen try downloading the problem chart.
+Now select several charts with your mouse or by using right click. Then select "**Download selected Charts**" and the Chart Downloader will start progressively downloading. If there is a chart which fails, uncheck it, download and then try downloading the problem chart.
 
 ![Download Selected Charts](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/12-Download-Selected-Charts.png)
 ### 12. Download Selected Charts
