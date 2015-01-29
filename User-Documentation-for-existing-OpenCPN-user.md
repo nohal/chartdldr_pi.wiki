@@ -20,21 +20,21 @@ The key to this is looking into your Opencpn.ini file
 `C:\ProgramData\opencpn\opencpn.ini`
 
 with a good Text Editor such as Note++. A Summary Example follows:
-> [ChartDirectories]
-> ChartDir1=C:\\Data-Dart\\Chart^
-> ChartDir10=C:\\Data-Dart\\Chart\\BSB_ROOT^3833189796959
-> ChartDir16=C:\\Data-Dart\\Chart\\BSB_ROOT\\02Region^549570326830
-> ChartDir15=C:\\Data-Dart\\Chart\\BSB_ROOT\\03Region^523427849392
-> ChartDir14=C:\\Data-Dart\\Chart\\BSB_ROOT\\04Region^334625477061
-> ChartDir2=C:\\Data-Dart\\Chart\\BSB_ROOT\\MA^22781777401
-> ChartDir4=C:\\Data-Dart\\Chart\\BSB_ROOT\\RI^5688829641
-> ChartDir5=C:\\Data-Dart\\Chart\\BSB_ROOT\\LISoverlap^145949915360
-> ChartDir3=C:\\Data-Dart\\Chart\\BSB_ROOT\\Brazil^1130990969414
-> ChartDir12=C:\\Data-Dart\\Chart\\ENC-ROOT^8195141991628
-> ChartDir6=C:\\Data-Dart\\Chart\\ENC-ROOT\\02Region^1193279887295
-> ChartDir7=C:\\Data-Dart\\Chart\\ENC-ROOT\\03Region^1588555144888
-> ChartDir9=C:\\Data-Dart\\Chart\\ENC-ROOT\\04Region^1035775725201
-> ChartDir11=C:\\Data-Dart\\Chart\\CM93ed2_2010May31^
+`[ChartDirectories]`
+`ChartDir1=C:\\Data-Dart\\Chart^`
+`ChartDir2=C:\\Data-Dart\\Chart\\BSB_ROOT^3833189796959`
+`ChartDir3=C:\\Data-Dart\\Chart\\BSB_ROOT\\02Region^549570326830`
+`ChartDir4=C:\\Data-Dart\\Chart\\BSB_ROOT\\03Region^523427849392`
+`ChartDir5=C:\\Data-Dart\\Chart\\BSB_ROOT\\04Region^334625477061`
+`ChartDir6=C:\\Data-Dart\\Chart\\BSB_ROOT\\MA^22781777401`
+`ChartDir7=C:\\Data-Dart\\Chart\\BSB_ROOT\\RI^5688829641`
+`ChartDir8=C:\\Data-Dart\\Chart\\BSB_ROOT\\LISoverlap^145949915360`
+`ChartDir9=C:\\Data-Dart\\Chart\\BSB_ROOT\\Brazil^1130990969414`
+`ChartDir10=C:\\Data-Dart\\Chart\\ENC-ROOT^8195141991628`
+`ChartDir11=C:\\Data-Dart\\Chart\\ENC-ROOT\\02Region^1193279887295`
+`ChartDir12=C:\\Data-Dart\\Chart\\ENC-ROOT\\03Region^1588555144888`
+`ChartDir13=C:\\Data-Dart\\Chart\\ENC-ROOT\\04Region^1035775725201`
+`ChartDir14=C:\\Data-Dart\\Chart\\CM93ed2_2010May31^`
 
 
 Existing Users have several options if they have created a Chart Directory structure that is different than 
