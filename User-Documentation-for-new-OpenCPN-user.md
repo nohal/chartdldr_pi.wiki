@@ -5,7 +5,7 @@
 * Free chart sources of RNC (raster) and ENC (s-57 vector) Charts through "Catalogs" formatted as xml files. 
 * Store Source Catalogs and list and "Update" individual charts and url locations
 * Permit selection of charts
-* Provide easy download capability to "predefined" and "custom" destination chart folders. 
+* Provide easy download and chart update capability to "predefined" and "custom" destination chart folders. 
 * Integrates with the Options > Chart selection as a Chart Downloader Tab.
 * Provide a means for users to extend the free chart sources as they are found. 
 
