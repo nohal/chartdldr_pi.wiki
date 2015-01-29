@@ -41,10 +41,16 @@ If the existing Chart Directory structure is not using
 `C:\\ProgramData\\opencpn\\Charts`
 
 1. Leave your charts as the are and learn how to create "Custom" Chart Catalogs with a user defined path.
-* * You will not have to delete and recreate the Chart File directories.
-* * You will not have to delete and recreate the Chart Groups.
-* * You will need to use and setup "Custom" Chart Catalogs.
+ * You will not have to delete and recreate the Chart File directories.
+ * You will not have to delete and recreate the Chart Groups.
+ * You will need to use and setup "Custom" Chart Catalogs.
 1. Move or Copy your Chart folders and files to conform with the "Predefined" Chart Catalog file structure.
-* * You will need to delete and recreate the Chart File directories.
-* * You will need to delete and recreate the Chart Groups.
-* * You will need to use and setup "Custom" Chart Catalogs.
+ * You will need to delete and recreate the Chart File directories.
+ * You will need to delete and recreate the Chart Groups.
+ * You will need to use and setup "Custom" Chart Catalogs.
+
+### Why change now?
+1. OpenCPN Version 4.0 has been released.
+1. The plugin file structure has become more mature and is generally using ProgramData/OpenCPN
+1. It is a good time to organize your Chart Directory now before starting to use Chartdownloader in earnest.
+1. It will save time in the long run.
