@@ -79,11 +79,11 @@ Now you have the charts you'd like to use, all downloaded to some specific locat
 * **Chart Files:** Advise OpenCPN where to look for chart directories, shortening "Scan Entire Chart Database".
 * **Chart Groups:** Configure Chart Groups so that it is easy to activate similar groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc) for use. Properly setup, this will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through unused files that are not in the area, or that you haven't selected to be active.
 
-To complete these two operations, please 
-![14-Chart-File](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/14-Chart-File.png)
+To complete these two operations, please do the following: 
 * Click on **Options > Charts > Chart Files Tab**, and "**Add**" your new directories. 
-![14-Chart-Group](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/14-Chart-Group.png)
+![14-Chart-File](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/14-Chart-File.png)
 * Click on **Options > Charts > Chart Group Tab** and "**Add**" a new Chart Group for each geographic or chart type and then add the appropriate chart directory(s) to the new group.
 Then when using the program you can right mouse click, Select Chart Group and then pick which Chart Group to use.
+![14-Chart-Group](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/14-Chart-Group.png)
 
 For more information about Chart Directory Tab and Chart Group Tab please see the main OpenCPN Documentation.
