@@ -79,6 +79,9 @@ Now you have the charts you'd like downloaded to some specific locations.
 * **Chart Directories:** Advise OpenCPN where to look for chart directories, shortening "Scan Entire Chart Database".
 * **Chart Groups:** Configure Chart Groups so that it is easy to activate similar groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc) for use. Properly setup, this will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through unused files that are not in the area, or that you haven't selected to be active.
 
-To do these two operations, please Click on the **Options > Charts > Chart Directory Tab**, and "**Add**" all your  directories. 
+To complete these operations, please 
+1. Click on **Options > Charts > Chart Directory Tab**, and "**Add**" your new directories. 
+2. Click on **Options > Charts > Chart Group Tab** and **Add** a new Chart Group for each geographic or chart type and then add the appropriate chart directory(s) to the new group.
+Then when using the program you can right mouse click, Select Chart Group and then pick which Chart Group to use.
 
-Then go to Options > Charts > Chart Group and create a new Chart Group for each geographic or chart type and add the appropriate chart directory to the group.
+For more information about Chart Directory Tab and Chart Group Tab please see the main OpenCPN Documentation.
