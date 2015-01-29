@@ -1,4 +1,4 @@
-# User Documentation for New OpenCPN user
+## User Documentation for New OpenCPN user
 
 **Purpose:** Chartdldr Plugin provides easy access to: 
 * Charts for new users.
