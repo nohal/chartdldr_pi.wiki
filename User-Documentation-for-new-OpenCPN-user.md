@@ -75,8 +75,13 @@ Downloading .... If there is a chart which fails, uncheck it, restart download a
 "**Add**" new "Custom" (radio button) Chart Catalog. Note that the Name, URL and Chart directory are completed manually. The **Browse** window for selection of the destination directory is shown. The rest of the custom operation is very similar to "**Predefined**" operation, however note that the URL and Destination directories have to be selected very carefully.
 
 ### 14 Other Actions needed to enable use of downloaded Charts
-Now you have the charts you'd like downloaded to some specific locations. 
+Now you have the charts you'd like to use, all downloaded to some specific locations. 
+
+![14-Chart-File]
+(https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/14-Chart%20File.png)
 * **Chart Files:** Advise OpenCPN where to look for chart directories, shortening "Scan Entire Chart Database".
+![14-Chart-Group]
+(https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/14-Chart%20File.png)
 * **Chart Groups:** Configure Chart Groups so that it is easy to activate similar groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc) for use. Properly setup, this will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through unused files that are not in the area, or that you haven't selected to be active.
 
 To complete these two operations, please 
