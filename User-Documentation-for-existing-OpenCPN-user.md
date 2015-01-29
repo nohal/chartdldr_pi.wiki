@@ -24,20 +24,18 @@ The key to this is looking into your Opencpn.ini file
 
 with a good Text Editor such as Note++. A Summary Example follows:
 
-```[ChartDirectories]```
-```ChartDir1=C:\\Data-Dart\\Chart^```
-```ChartDir2=C:\\Data-Dart\\Chart\\BSB_ROOT^3833189796959```
-```ChartDir3=C:\\Data-Dart\\Chart\\BSB_ROOT\\02Region^549570326830```
-```ChartDir4=C:\\Data-Dart\\Chart\\BSB_ROOT\\03Region^523427849392```
-```ChartDir8=C:\\Data-Dart\\Chart\\BSB_ROOT\\LISoverlap^145949915360```
-```ChartDir9=C:\\Data-Dart\\Chart\\BSB_ROOT\\Brazil^1130990969414```
-```ChartDir10=C:\\Data-Dart\\Chart\\ENC-ROOT^8195141991628```
-```ChartDir11=C:\\Data-Dart\\Chart\\ENC-ROOT\\02Region^1193279887295```
-```ChartDir12=C:\\Data-Dart\\Chart\\ENC-ROOT\\03Region^1588555144888>```
+> ```[ChartDirectories]```
+> ```ChartDir1=C:\\Data-Dart\\Chart^```
+> ```ChartDir2=C:\\Data-Dart\\Chart\\BSB_ROOT^3833189796959```
+> ```ChartDir3=C:\\Data-Dart\\Chart\\BSB_ROOT\\02Region^549570326830```
+> ```ChartDir4=C:\\Data-Dart\\Chart\\BSB_ROOT\\03Region^523427849392```
+> ```ChartDir8=C:\\Data-Dart\\Chart\\BSB_ROOT\\LISoverlap^145949915360```
+> ```ChartDir9=C:\\Data-Dart\\Chart\\BSB_ROOT\\Brazil^1130990969414```
+> ```ChartDir10=C:\\Data-Dart\\Chart\\ENC-ROOT^8195141991628```
+> ```ChartDir11=C:\\Data-Dart\\Chart\\ENC-ROOT\\02Region^1193279887295```
+> ```ChartDir12=C:\\Data-Dart\\Chart\\ENC-ROOT\\03Region^1588555144888>```
 
-
-`TEST`
-
+#
 ### Existing User Options for effective use of the Chart Downloader
 If the existing Chart Directory structure is not using  
 
