@@ -11,7 +11,7 @@
 
 **Requirements:** To use this plugin you must have OpenCPN running and a good internet connection. Since you may be downloading many megabytes of charts it is best to do this with a good connection, hardwired ethernet is best. Poor or interrupted internet connections will create frustration and more trouble messages and there is very little we can do to help you in this situation.
  
-**Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS. Please follow these instructions carefully. If you already have a previous Chartdldr installed in this one case, we suggest installing over the top without installing the previous version in order to preserve your existing Catalogs [Pavel, change if they should uninstall first],  After downloading and installing the plugin, restart OpenCPN and select Options > Charts > Chart Downloader Tab, which is the plugin. There will be no icon.
+**Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS. Please follow these instructions carefully. If you already have a previous Chartdldr installed in this one case, we suggest installing over the top without installing the previous version in order to preserve your existing Catalogs [**_Pavel, change if they should uninstall first]_**,  After downloading and installing the plugin, restart OpenCPN and select Options > Charts > Chart Downloader Tab, which is the plugin. There will be no icon.
 
 ![Chart Downloader Tab]
 (https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/1-Chart-Downloader-Tab.png)
