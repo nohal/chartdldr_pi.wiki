@@ -44,7 +44,8 @@ If the existing Chart Directory structure is not using
  * You will not have to delete and recreate the Chart File directories.
  * You will not have to delete and recreate the Chart Groups.
  * You will need to use and setup "Custom" Chart Catalogs.
-1. Move or Copy your Chart folders and files to conform with the "Predefined" Chart Catalog file structure.
+
+2. Move or Copy your Chart folders and files to conform with the "Predefined" Chart Catalog file structure.
  * You will need to delete and recreate the Chart File directories.
  * You will need to delete and recreate the Chart Groups.
  * You will need to use and setup "Custom" Chart Catalogs.
