@@ -81,7 +81,7 @@ Now you have the charts you'd like downloaded to some specific locations.
 
 To complete these operations, please 
 1. Click on **Options > Charts > Chart Directory Tab**, and "**Add**" your new directories. 
-2. Click on **Options > Charts > Chart Group Tab** and **Add** a new Chart Group for each geographic or chart type and then add the appropriate chart directory(s) to the new group.
+1. Click on **Options > Charts > Chart Group Tab** and **Add** a new Chart Group for each geographic or chart type and then add the appropriate chart directory(s) to the new group.
 Then when using the program you can right mouse click, Select Chart Group and then pick which Chart Group to use.
 
 For more information about Chart Directory Tab and Chart Group Tab please see the main OpenCPN Documentation.
