@@ -49,6 +49,7 @@ If the existing Chart Directory structure is not using
  + You will not have to delete and recreate the Chart File directories.
  + You will not have to delete and recreate the Chart Groups.
  + You will need to learn and use "Custom" Chart Catalogs.
+ + You will use the Chart File tab folders, or the ChartDirectories section of the Opencpn.ini to create the custom paths to "Add" catalogs.
 
 2. Move or Copy your Chart folders and files to conform with the "Predefined" Chart Catalog file structure.
  + You will need to delete and recreate the Chart File directories.
