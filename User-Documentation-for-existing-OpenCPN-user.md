@@ -22,7 +22,8 @@ The key to this is looking into your Opencpn.ini file
 
 `C:\ProgramData\opencpn\opencpn.ini`
 
-with a good Text Editor such as Note++. A Summary Example follows:
+with a good Text Editor such as Note++. 
+Suggestion: The order below is determined by when the Folder was added. If you would like to rearrange the order as shown in the Chart File tab, you can manually edit this section, renumber and save the ini file. A Summary Example follows:
 
 > ```[ChartDirectories]```
 > ```ChartDir1=C:\\Data-Dart\\Chart^```
@@ -35,7 +36,7 @@ with a good Text Editor such as Note++. A Summary Example follows:
 > ```ChartDir11=C:\\Data-Dart\\Chart\\ENC-ROOT\\02Region^1193279887295```
 > ```ChartDir12=C:\\Data-Dart\\Chart\\ENC-ROOT\\03Region^1588555144888>```
 #
-Suggestion: The order above is determined by when the Folder was added. If you would like to rearrange the order as shown in the Chart File tab, you can manually edit this section and renumbering and save the ini file.
+
 ### Existing User Options for effective use of the Chart Downloader
 If the existing Chart Directory structure is not using  
 
