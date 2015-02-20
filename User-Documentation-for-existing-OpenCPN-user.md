@@ -22,8 +22,11 @@ The key to this is looking into your Opencpn.ini file
 
 `C:\ProgramData\opencpn\opencpn.ini`
 
-with a good Text Editor such as Note++. 
-Suggestion: The order below is determined by when the Folder was added. If you would like to rearrange the order as shown in the Chart File tab, you can manually edit this section, renumber and save the ini file. A Summary Example follows:
+with a good Text Editor such as Note++.
+ 
+Suggestion: The order below is determined by when the Folder was added. If you would like to rearrange the order as shown in the Chart File tab, you can manually edit this section, renumber and save the ini file. 
+
+A Summary Example follows:
 
 > ```[ChartDirectories]```
 > ```ChartDir1=C:\\Data-Dart\\Chart^```
