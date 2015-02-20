@@ -1,7 +1,7 @@
 User Documentation for existing OpenCPN users
 
 ### 1. Predefined" Directory Structure
-There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows the charts are always placed in 
+There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows selection of "Predefined" option will cause the charts too always be placed in 
 
 `C:\\ProgramData\\opencpn\\Charts`
 
@@ -11,7 +11,7 @@ with RNC (Raster BSB) and ENC (Vector) charts being placed in subdirectories bel
 
 `C:\\ProgramData\\opencpn\\Charts`
 
-This location makes a considerable sense for most users, because all the data associated with Opencpn, Plugins, Routes and Tracks, navobj.xml's are generally located under the next directory up
+This location makes a considerable sense for most users, because all the data associated with Opencpn, Plugins, Routes and Tracks, navobj.xml's, etc are generally located under the next directory up
 
 `C:\\ProgramData\\opencpn `
 
