@@ -34,8 +34,8 @@ with a good Text Editor such as Note++. A Summary Example follows:
 > ```ChartDir10=C:\\Data-Dart\\Chart\\ENC-ROOT^8195141991628```
 > ```ChartDir11=C:\\Data-Dart\\Chart\\ENC-ROOT\\02Region^1193279887295```
 > ```ChartDir12=C:\\Data-Dart\\Chart\\ENC-ROOT\\03Region^1588555144888>```
-Suggestion: The order above is determined by when the Folder was added. If you would like to rearrange the order as shown in the Chart File tab, you can manually edit this section and renumbering and save the ini file.
 #
+Suggestion: The order above is determined by when the Folder was added. If you would like to rearrange the order as shown in the Chart File tab, you can manually edit this section and renumbering and save the ini file.
 ### Existing User Options for effective use of the Chart Downloader
 If the existing Chart Directory structure is not using  
 
