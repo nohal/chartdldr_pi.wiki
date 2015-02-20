@@ -45,15 +45,15 @@ If the existing Chart Directory structure is not using
 
 `C:\\ProgramData\\opencpn\\Charts`
 
-1. Leave your charts as the are and learn how to create "Custom" Chart Catalogs with a user defined path.
+1. Leave your charts as they are and learn how to create "Custom" Chart Catalogs with a user defined path.
  + You will not have to delete and recreate the Chart File directories.
  + You will not have to delete and recreate the Chart Groups.
- + You will need to use and setup "Custom" Chart Catalogs.
+ + You will need to learn and use "Custom" Chart Catalogs.
 
 2. Move or Copy your Chart folders and files to conform with the "Predefined" Chart Catalog file structure.
  + You will need to delete and recreate the Chart File directories.
  + You will need to delete and recreate the Chart Groups.
- + You will need to use and setup "Custom" Chart Catalogs.
+ + You will need to learn and use "Custom" Chart Catalogs.
 
 ### Why change now?
 1. OpenCPN Version 4.0 has been released.
