@@ -45,15 +45,18 @@ If the existing Chart Directory structure is not using
 
 `C:\\ProgramData\\opencpn\\Charts`
 
-1. Leave your charts as they are and learn how to create "Custom" Chart Catalogs with a user defined path.
+1. Run two Chart Folder systems, your current one and when "Adding" a "Catalog" using Chart Downloader just accept "Predefined".  You will be creating a second main location for currently downloaded charts under `C:\\ProgramData\\opencpn\\Charts`    Your existing charts will remain intact.
+
+2. Leave your charts where they are located and learn how to create "Custom" Chart Catalogs with a user defined path.
  + You will not have to delete and recreate the Chart File directories.
  + You will not have to delete and recreate the Chart Groups.
  + You will need to learn and use "Custom" Chart Catalogs.
- + You will use the Chart File tab folders, or the ChartDirectories section of the Opencpn.ini to create the custom paths to "Add" catalogs.
+ + You will use the Chart File tab folders, or the ChartDirectories section of the Opencpn.ini to create the appropriate custom paths to "Add" catalogs.
 
 2. Move or Copy your Chart folders and files to conform with the "Predefined" Chart Catalog file structure.
+ + You will need to move your charts into the "Predetermined" file structure under `C:\\ProgramData\\opencpn\\Charts`
  + You will need to delete and recreate the Chart File directories.
- + You will need to delete and recreate the Chart Groups.
+ + You will need to adjust all Chart Groups using the new ChartDirectories.
  + You will need to learn and use "Custom" Chart Catalogs.
 
 ### Why change now?
