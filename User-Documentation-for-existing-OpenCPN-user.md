@@ -45,7 +45,10 @@ If the existing Chart Directory structure is not using
 
 `C:\\ProgramData\\opencpn\\Charts`
 
-1. Run two Chart Folder systems, your current one and when "Adding" a "Catalog" using Chart Downloader just accept "Predefined".  You will be creating a second main location for currently downloaded charts under `C:\\ProgramData\\opencpn\\Charts`    Your existing charts will remain intact.
+1. Run two Chart Folder systems, 
+  + Your existing files and directory structure
+  + The "Predefined" `C:\\ProgramData\\opencpn\\Charts` created when "Adding" a "Catalog" using Chart Downloader just accepting "Predefined".  
+  + You will be creating a second main location for currently downloaded charts and your existing charts will remain intact.
 
 2. Leave your charts where they are located and learn how to create "Custom" Chart Catalogs with a user defined path.
  + You will not have to delete and recreate the Chart File directories.
