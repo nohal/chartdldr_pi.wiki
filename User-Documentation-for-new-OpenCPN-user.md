@@ -32,7 +32,7 @@ After you have downloaded the charts for the catalog then you must tell OpenCPN 
 
 If this is the only catalog you want then you are ready to return back to OpenCPN and start navigating with your new charts. If you want more charts from a different catalog just click the "**Chart Downloader**" tab and add another catalog and get the charts.
 
-"**NOTE: BE SURE TO ADD EACH CHART DIRECTORY TO THE CHART FILES TAB. OTHERWISE OpenCPN WILL NOT SEE THE CHARTS.**
+**NOTE: BE SURE TO ADD EACH CHART DIRECTORY TO THE CHART FILES TAB. OTHERWISE OpenCPN WILL NOT SEE THE CHARTS.**
 
 
 
