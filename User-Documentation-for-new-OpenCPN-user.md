@@ -9,15 +9,35 @@
 * Integrates with the Options > Chart selection as a Chart Downloader Tab.
 * Provide a means for users to extend the free chart sources as they are found. 
 
-**Requirements:** To use this plugin you must have OpenCPN running and a good internet connection. Since you may be downloading many megabytes of charts it is best to do this with a good connection, hardwired ethernet is best. Poor or interrupted internet connections will create frustration and more trouble messages and there is very little we can do to help you in this situation.
+**Requirements:** To use this plugin you should already have OpenCPN installed and a good internet connection. Since you may be downloading many megabytes of charts a good quality internet connection will help. Poor or interrupted internet connections may cause chart downloads to fail or timeout. The plugin will tell you if any charts do not download correctly. It is easy to retry any failed downloads.
  
-**Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS. Please follow these instructions carefully. If you already have a previous Chartdldr installed in this one case, we suggest installing over the top without installing the previous version in order to preserve your existing Catalogs [**_Pavel, please change if they should uninstall first]_**,  After downloading and installing the plugin, restart OpenCPN and select Options > Charts > Chart Downloader Tab, which is the plugin. There will be no icon.
+**Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS. Close OpenCPN before installing the plugin and follow the installation instructions carefully. If you already have a previous beta version of the Chartdldr plugin it is ok to install without uninstalling the previous version. After downloading and installing the plugin start OpenCPN. There will be no icon on the toolbar. Select Options > Charts > Chart Downloader Tab, which is the plugin. If you don't see the Chart Downloader tab at the far right something may have gone wrong in the installation. Check the opencpn.log file for information that may indicate the problem. This is what the plugin looks like when first opened:
 
 ![Chart Downloader Tab]
 (https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/1-Chart-Downloader-Tab.png)
 ### 1. Chart Downloader Tab
 Overview: This screen has two sections.
-The top section is for Chart Catalogs which are retrieved from sources on the internet using the "**Add**" button.
+The top section is for Chart Catalogs. A Chart Catalog will be provided by each supplier of charts. Some chart sources provide many different catalogs. For example, in the USA NOAA provides chart catalogs for each state, region and Coast Guard district. NOAA also supplies a large catalog of all their charts. There are separate raster (RNC) and vector (ENC) NOAA chart catalogs. Other countries may provide similar chart catalogs. So the first step in getting new charts is to get a chart catalog. Once you have a catalog then you can select which charts should be downloaded.
+
+### 2. Add Catalog
+Click the "**Add**" button to get the "**New chart source**" dialog. There are "**Predefined**" catalogs from several sources. The catalogs are organized similar to folders in a directory. Open each folder to see subfolders. Open subfolders to see catalogs. Select any catalog you like by clicking the catalog description. After clicking the catalog the "**Chart Directory**" will be automatically filled in. This is the directory on your computer where the catalog and the charts for this catalog will be downloaded. If the recommended directory is acceptable click "**OK**". Otherwise you can use the "**Browse**" button to browse to another directory where you want the catalog and charts to be kept. Make a note of the Chart Directory as you will need this information later. Once you are happy with the Chart Directory click "**OK**".
+
+Now you will see the Chart Catalog listed in the Catalogs section. Note that it will say (Please update first) under the "**Released**" column. Click the catalog name then click the "**Update**" button. The downloader will retrieve the catalog from the server. After the catalog is saved a list of charts will appear in the lower section. Each chart has a check box. If the box is checked then that chart is scheduled to be downloaded. By default any chart not downloaded already or a chart that is out of data will be checked. Usually this is what you want.
+
+### 3. Download Charts
+Clock the "**Download selected charts**" button. Each chart will be downloaded separately. A progress box will pop as each chart is downloaded. If any charts do not download correctly a warning will pop up at the end. Sometimes a slow internet connection will cause a chart not to download. You can just click the "**Download selected charts**" button again and any missed charts will be attempted again. A reminder box will pop up to tell you that you have to notify OpenCPN where to find the charts. We'll do that in the next step.
+
+### 4. Add Directory
+After you have downloaded the charts for the catalog then you must tell OpenCPN where to find the charts. To do that make a note of the "**Local path**" to the charts in the Catalogs section. Then click the "**Chart Files**" tab. Then click the "**Add Directory ...**" button. Browse to the same directory where the charts were downloaded and click "**OK**". OpenCPN will scan all the charts and register them for use. In a later version of the plugin this step will be done automatically but that requires a change to OpenCPN itself. So for now you have to do this step manually.
+
+If this is the only catalog you want then you are ready to return back to OpenCPN and start navigating with your new charts. If you want more charts from a different catalog just click the "**Chart Downloader**" tab and add another catalog and get the charts.
+
+"**NOTE: BE SURE TO ADD EACH CHART DIRECTORY TO THE CHART FILES TAB. OTHERWISE OpenCPN WILL NOT SEE THE CHARTS.**
+
+
+
+
+
 Once the "**Add**" button settings for source Catalog and destination directory have been accepted the Catalog will appear in the upper window. Selection of "**Update**" button will prompt the new Catalog to query for a current List of Charts (xml file) which will appear in the lower window.
 The bottom section has the "**List of Charts**" for the highlighted "**Chart Catalog**" in the upper window. Specific charts can be selected for "**Download**" by checking the boxes or right mouse click in the bottom window area and selecting an appropriate action.
 Let's step through this to see how it works.
