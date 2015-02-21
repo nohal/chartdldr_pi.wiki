@@ -11,7 +11,11 @@
 
 **Requirements:** To use this plugin you should already have OpenCPN installed and a good internet connection. Since you may be downloading many megabytes of charts a good quality internet connection will help. Poor or interrupted internet connections may cause chart downloads to fail or timeout. The plugin will tell you if any charts do not download correctly. It is easy to retry any failed downloads.
  
-**Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS. Close OpenCPN before installing the plugin and follow the installation instructions carefully. If you already have a previous beta version of the Chartdldr plugin it is ok to install without uninstalling the previous version. After downloading and installing the plugin start OpenCPN. There will be no icon on the toolbar. Select Options > Charts > Chart Downloader Tab, which is the plugin. If you don't see the Chart Downloader tab at the far right something may have gone wrong in the installation. Check the opencpn.log file for information that may indicate the problem. This is what the plugin looks like when first opened:
+**Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS. Close OpenCPN before installing the plugin and follow the installation instructions carefully. If you already have a previous beta version of the Chartdldr plugin it is ok to install without uninstalling the previous version. After downloading and installing the plugin start OpenCPN. There will be no icon on the toolbar. Select Options > Charts > Chart Downloader Tab, which is the plugin. If you don't see the Chart Downloader tab at the far right something may have gone wrong in the installation. Check the opencpn.log file for information that may indicate the problem.
+
+Once the plugin is installed let's download some charts. After that we will explain in detail all the buttons and features.
+
+This is what the plugin looks like when first opened:
 
 ![Chart Downloader Tab]
 (https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/1-Chart-Downloader-Tab.png)
