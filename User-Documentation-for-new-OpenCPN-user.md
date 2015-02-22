@@ -11,9 +11,16 @@
 
 **Requirements:** To use this plugin you should already have OpenCPN installed and a good internet connection. Since you may be downloading many megabytes of charts a good quality internet connection will help. Poor or interrupted internet connections may cause chart downloads to fail or timeout. The plugin will tell you if any charts do not download correctly. It is easy to retry any failed downloads.
  
-**Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS. Close OpenCPN before installing the plugin and follow the installation instructions carefully. If you already have a previous beta version of the Chartdldr plugin it is ok to install without uninstalling the previous version. After downloading and installing the plugin start OpenCPN. There will be no icon on the toolbar. Select Options > Charts > Chart Downloader Tab, which is the plugin. If you don't see the Chart Downloader tab at the far right something may have gone wrong in the installation. Check the opencpn.log file for information that may indicate the problem.
+**Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS. Close OpenCPN before installing the plugin and follow the installation instructions carefully. If you already have a previous beta version of the Chartdldr plugin it is ok to install without uninstalling the previous version. After downloading and installing the plugin start OpenCPN. As with most plugins you first have to enable the plugin. To do that select Options > Plugins. The Chart Downloader plug will be disabled. Enable it and select the options you wish. Most users will want to select that new and updated charts are automatically flagged for downloading. This might be a good place to explain some concepts used by the Chart Downloader. 
 
-Once the plugin is installed let's download some charts. After that we will explain in detail all the buttons and features.
+**A Few Concepts:**
+The Chart Downloader relies on catalogs of charts. A catalog is typically an XML file containing the names of charts along with the most recent chart update date and time. The catalog also gives the internet address of the actual chart data. So before it can download any charts we first have to have one or more chart catalogs. Catalogs are provided by the chart source provider (e.g. NOAA in the USA). When a catalog is loaded the Chart Downloader automatically scans the existing charts on your computer looking for updates or new charts in the catalog. The options to automatically select new and updated charts just means that during the scan any new or updated charts will be automatically flagged for downloading. This is usually what you will want.
+
+The other option is the directory where charts will be kept. Usually you can accept the directory the Chart Downloader recommends. But if you have a different directory where you want to store charts change it now to your preferred location. OpenCPN does not care where you put your charts but you have to tell it where they are. So make note of the default chart directory you select as you will need to know this after downloading charts.
+
+
+**Downloading Charts:**
+Once the plugin is installed and enabled let's download some charts. After that we will explain in detail all the buttons and features.
 
 This is what the plugin looks like when first opened:
 
