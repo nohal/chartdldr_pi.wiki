@@ -11,7 +11,8 @@
 
 **Requirements:** To use this plugin you should already have OpenCPN installed and a good internet connection. Since you may be downloading many megabytes of charts a good quality internet connection will help. Poor or interrupted internet connections may cause chart downloads to fail or timeout. The plugin will tell you if any charts do not download correctly. It is easy to retry any failed downloads.
 
-
+![Options Plugin Dialog]
+(https://tgp-architects.com/chartdldr/01-PluginDialog.png)
 
 **Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS. Close OpenCPN before installing the plugin and follow the installation instructions carefully. If you already have a previous beta version of the Chartdldr plugin it is ok to install without uninstalling the previous version. After downloading and installing the plugin start OpenCPN. As with most plugins you first have to enable the plugin. To do that select Options > Plugins. The Chart Downloader plugin will be disabled the first time you run OpenCPN after installing the plugin. Turn the downloader on by clicking the Enable button. Then click the Preferences button to select the options you wish. This might be a good place to explain some concepts used by the Chart Downloader. 
 
