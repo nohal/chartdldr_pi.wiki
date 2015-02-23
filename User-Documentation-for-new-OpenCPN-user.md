@@ -10,8 +10,14 @@
 * Provide a means for users to extend the free chart sources as they are found. 
 
 **Requirements:** To use this plugin you should already have OpenCPN installed and a good internet connection. Since you may be downloading many megabytes of charts a good quality internet connection will help. Poor or interrupted internet connections may cause chart downloads to fail or timeout. The plugin will tell you if any charts do not download correctly. It is easy to retry any failed downloads.
- 
+
+![Options Plugin Dialog]
+(https://tgp-architects.com/chartdldr/01-PluginDialog.png)
+
 **Download the Plugin:** You will find the plugin available for download here where you will find instructions for your OS. Close OpenCPN before installing the plugin and follow the installation instructions carefully. If you already have a previous beta version of the Chartdldr plugin it is ok to install without uninstalling the previous version. After downloading and installing the plugin start OpenCPN. As with most plugins you first have to enable the plugin. To do that select Options > Plugins. The Chart Downloader plugin will be disabled the first time you run OpenCPN after installing the plugin. Turn the downloader on by clicking the Enable button. Then click the Preferences button to select the options you wish. This might be a good place to explain some concepts used by the Chart Downloader. 
+
+![Preferences]
+(https://tgp-architects.com/chartdldr/02-Preferences.png)
 
 **A Few Concepts:**
 The first option controls the location of downloaded charts. The Chart Downloader will "recommend" a chart location in the "Default Path to Charts" option. You can use the recommended path or you can use the Browse button to select any path where your downloaded charts will be stored. OpenCPN does not care where you put your charts but you have to tell it where they are so remember what path you have selected as you will need this information after downloading charts. OpenCPN does not care where you put your charts but you have to tell it where they are. So make note of the default chart directory you select as you will need to know this after downloading charts.
