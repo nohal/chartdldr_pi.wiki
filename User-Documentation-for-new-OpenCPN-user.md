@@ -54,6 +54,8 @@ Now you will see the Chart Catalog listed in the Catalogs section. Note that it 
 ### 3. Download Charts
 Clock the "**Download selected charts**" button. Each chart will be downloaded separately. A progress box will pop as each chart is downloaded. If any charts do not download correctly a warning will pop up at the end. Sometimes a slow internet connection will cause a chart not to download. You can just click the "**Download selected charts**" button again and any missed charts will be attempted again. A reminder box will pop up to tell you that you have to notify OpenCPN where to find the charts. We'll do that in the next step.
 
+![After Download Charts]
+(http://tgp-architects.com/chartdldr/06-AfterUpdate.png)
 ### 4. Add Directory
 After you have downloaded the charts for the catalog then you must tell OpenCPN where to find the charts. To do that make a note of the "**Local path**" to the charts in the Catalogs section. Then click the "**Chart Files**" tab. Then click the "**Add Directory ...**" button. Browse to the same directory where the charts were downloaded and click "**OK**". OpenCPN will scan all the charts and register them for use. In a later version of the plugin this step will be done automatically but that requires a change to OpenCPN itself. So for now you have to do this step manually.
 
