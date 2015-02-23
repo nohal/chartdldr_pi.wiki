@@ -49,6 +49,8 @@ Click the "**Add**" button to get the "**New chart source**" dialog. There are "
 
 Now you will see the Chart Catalog listed in the Catalogs section. Note that it will say (Please update first) under the "**Released**" column. Click the catalog name then click the "**Update**" button. The downloader will retrieve the catalog from the server. After the catalog is saved a list of charts will appear in the lower section. Each chart has a check box. If the box is checked then that chart is scheduled to be downloaded. By default any chart not downloaded already or a chart that is out of data will be checked. Usually this is what you want.
 
+![Download Charts]
+(http://tgp-architects.com/chartdldr/05-PleaseUpdate.png)
 ### 3. Download Charts
 Clock the "**Download selected charts**" button. Each chart will be downloaded separately. A progress box will pop as each chart is downloaded. If any charts do not download correctly a warning will pop up at the end. Sometimes a slow internet connection will cause a chart not to download. You can just click the "**Download selected charts**" button again and any missed charts will be attempted again. A reminder box will pop up to tell you that you have to notify OpenCPN where to find the charts. We'll do that in the next step.
 
