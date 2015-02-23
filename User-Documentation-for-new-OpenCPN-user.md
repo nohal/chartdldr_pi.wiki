@@ -26,6 +26,10 @@ The Chart Downloader relies on catalogs of charts. A catalog is typically an XML
 
 Catalogs are provided by the chart source provider (e.g. NOAA in the USA). When a catalog is loaded the Chart Downloader automatically scans the existing charts on your computer looking for updates or new charts listed in the catalog. The options to automatically select "All updated charts" and "All new charts" means that during the automatic scan any new or updated charts will be automatically flagged for downloading. Usually you want to select both of these options. If necessary you can change them later by returning to Options > Plugins > Chart Downloader.
 
+![Add New Chart Catalog Source]
+(http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
+
+
 **Downloading Charts:**
 Once the plugin is enabled and preferences selected we can download some charts. After that we will explain in detail all the buttons and features. Unlike many plugins the Chart Downloader does not appear on the tool bar. It is located on a tab under the Options > Charts section.
 
