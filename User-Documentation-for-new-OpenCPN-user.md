@@ -42,6 +42,8 @@ This is what the plugin looks like when first opened by clicking Options > Chart
 Overview: This screen has two sections.
 The top section is for Chart Catalogs. A Chart Catalog will be provided by each supplier of charts. Some chart sources provide many different catalogs. For example, in the USA NOAA provides chart catalogs for each state, region and Coast Guard district. NOAA also supplies a large catalog of all their charts. There are separate raster (RNC) and vector (ENC) NOAA chart catalogs. Other countries may provide similar chart catalogs. So the first step in getting new charts is to get a chart catalog. Once you have a catalog then you can select which charts should be downloaded.
 
+![Add New Chart Catalog Source]
+(http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
 ### 2. Add Catalog
 Click the "**Add**" button to get the "**New chart source**" dialog. There are "**Predefined**" catalogs from several sources. The catalogs are organized similar to folders in a directory. Open each folder to see subfolders. Open subfolders to see catalogs. Select any catalog you like by clicking the catalog description. After clicking the catalog the "**Chart Directory**" will be automatically filled in. This is the directory on your computer where the catalog and the charts for this catalog will be downloaded. If the recommended directory is acceptable click "**OK**". Otherwise you can use the "**Browse**" button to browse to another directory where you want the catalog and charts to be kept. Make a note of the Chart Directory as you will need this information later. Once you are happy with the Chart Directory click "**OK**".
 
