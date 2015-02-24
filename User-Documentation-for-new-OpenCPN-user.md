@@ -50,15 +50,14 @@ The top section is for Chart Catalogs. A Chart Catalog will be provided by each 
 ### 2. Add Catalog
 Click the "**Add**" button to get the "**New chart source**" dialog. There are "**Predefined**" catalogs from several sources. The catalogs are organized similar to folders in a directory. Open each folder to see subfolders. Open subfolders to see catalogs. Select any catalog you like by clicking the catalog description. After clicking the catalog the "**Chart Directory**" will be automatically filled in. This is the directory on your computer where the catalog and the charts for this catalog will be downloaded. If the recommended directory is acceptable click "**OK**". Otherwise you can use the "**Browse**" button to browse to another directory where you want the catalog and charts to be kept. Make a note of the Chart Directory as you will need this information later. Once you are happy with the Chart Directory click "**OK**".
 
+![Please Update Catalog]
+(http://tgp-architects.com/chartdldr/05-PleaseUpdate.png)
 Now you will see the Chart Catalog listed in the Catalogs section. Note that it will say (Please update first) under the "**Released**" column. Click the catalog name then click the "**Update**" button. The downloader will retrieve the catalog from the server. After the catalog is saved a list of charts will appear in the lower section. Each chart has a check box. If the box is checked then that chart is scheduled to be downloaded. By default any chart not downloaded already or a chart that is out of data will be checked. Usually this is what you want.
 
-![Download Charts]
-(http://tgp-architects.com/chartdldr/05-PleaseUpdate.png)
+![After Update Chart Catalog]
+(http://tgp-architects.com/chartdldr/06-AfterUpdate.png)
 ### 3. Download Charts
 Clock the "**Download selected charts**" button. Each chart will be downloaded separately. A progress box will pop as each chart is downloaded. If any charts do not download correctly a warning will pop up at the end. Sometimes a slow internet connection will cause a chart not to download. You can just click the "**Download selected charts**" button again and any missed charts will be attempted again. A reminder box will pop up to tell you that you have to notify OpenCPN where to find the charts. We'll do that in the next step.
-
-![After Update Charts]
-(http://tgp-architects.com/chartdldr/06-AfterUpdate.png)
 
 ![After Download Charts]
 (http://tgp-architects.com/chartdldr/07-AfterDownload.png)
