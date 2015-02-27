@@ -42,7 +42,7 @@ This is what the plugin looks like when first opened by clicking Options > Chart
 (http://tgp-architects.com/chartdldr/03-Chart-Downloader-Tab-First-Time.png)
 ### 1. Chart Downloader Tab
 Overview: This screen has two sections.
-The top section is for Chart Catalogs. A Chart Catalog will be provided by each supplier of charts. Some chart sources provide many different catalogs. For example, in the USA NOAA provides chart catalogs for each state, region and Coast Guard district. NOAA also supplies a large catalog of all their charts. There are separate raster (RNC) and vector (ENC) NOAA chart catalogs. Other countries may provide similar chart catalogs. So the first step in getting new charts is to get a chart catalog. Once you have a catalog then you can select which charts should be downloaded.
+The top section is for Chart Catalogs. A Chart Catalog will be provided by each supplier of charts. Some chart sources provide many different catalogs. For example, in the USA NOAA provides chart catalogs for each state, region and Coast Guard district. NOAA also supplies a large catalog of all their charts. There are separate raster (RNC) and vector (ENC) NOAA chart catalogs. Other countries may provide similar chart catalogs. The first step in getting new charts is to select or "Add" the appropriate chart catalog and then "Update" it. Once this is done you can select which charts should be downloaded.
 
 ![Add New Chart Catalog Source]
 (http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
