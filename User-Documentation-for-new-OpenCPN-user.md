@@ -19,14 +19,15 @@
 
 ### A Few Concepts:
 
+![Preferences]
+(http://tgp-architects.com/chartdldr/02-Preferences.png)
 **Default Path to Charts:** 
 The first option controls the location of downloaded charts. The Chart Downloader will "recommend" a chart location in the "Default Path to Charts" option. You can use the recommended path or you can use the Browse button to select any path where your downloaded charts will be stored. OpenCPN does not care where you put your charts but you have to tell it where they are so remember what path you have selected as you will need this information after downloading charts. OpenCPN does not care where you put your charts but you have to tell it where they are. So make note of the default chart directory you select as you will need to know this after downloading charts.
 
-**Chart Catalogs:**
-The Chart Downloader relies on catalogs of charts. A catalog is typically an XML file containing the names of charts along with the most recent chart update date and time. The catalog also gives the internet address of the actual chart data. So before downloading any charts we first have to download one or more chart catalogs. Below is the typical Add Catalog dialog window. We will explain its use later below.
-
 ![Add New Chart Catalog Source]
 (http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
+**Chart Catalogs:**
+The Chart Downloader relies on catalogs of charts. A catalog is typically an XML file containing the names of charts along with the most recent chart update date and time. The catalog also gives the internet address of the actual chart data. So before downloading any charts we first have to download one or more chart catalogs. Below is the typical Add Catalog dialog window. We will explain its use later below.
 
 Catalogs are provided by the chart source provider (e.g. NOAA in the USA). When a catalog is loaded the Chart Downloader automatically scans the existing charts on your computer looking for updates or new charts listed in the catalog. The options to automatically select "All updated charts" and "All new charts" means that during the automatic scan any new or updated charts will be automatically flagged for downloading. Usually you want to select both of these options. If necessary you can change them later by returning to Options > Plugins > Chart Downloader.
 
