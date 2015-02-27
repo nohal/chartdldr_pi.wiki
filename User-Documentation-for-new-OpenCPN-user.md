@@ -29,7 +29,7 @@ The first option controls the location of downloaded charts. The Chart Downloade
 (http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
 
 **Chart Catalogs:**
-The Chart Downloader relies on catalogs of charts. A catalog is typically an XML file containing the names of charts along with the most recent chart update date and time. The catalog also gives the internet address of the actual chart data. So before downloading any charts we first have to download one or more chart catalogs. Below is the typical Add Catalog dialog window. We will explain its use later below.
+The Chart Downloader relies on catalogs of charts. A catalog is typically an XML file containing the names of charts along with the most recent chart update date and time. The catalog also gives the internet address of the actual chart data. So before downloading any charts we first have to download one or more chart catalogs. Below is the typical Add Catalog dialog window. We will explain its use below.
 
 Catalogs are provided by the chart source provider (e.g. NOAA in the USA). When a catalog is loaded the Chart Downloader automatically scans the existing charts on your computer looking for updates or new charts listed in the catalog. The options to automatically select "All updated charts" and "All new charts" means that during the automatic scan any new or updated charts will be automatically flagged for downloading. Usually you want to select both of these options. If necessary you can change them later by returning to Options > Plugins > Chart Downloader.
 
