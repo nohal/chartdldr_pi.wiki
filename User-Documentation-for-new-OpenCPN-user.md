@@ -69,6 +69,7 @@ A reminder box will pop up to tell you that you have to notify OpenCPN where to 
 
 ### 4. Chart Files Tab - Add Directory
 **Chart Files:** is a list of chart directories that directs OpenCPN to scan certain directories, shortening "Scan Entire Chart Database" process.
+
 After you have downloaded the charts for the catalog then you must tell OpenCPN where to find the charts. To do that make a note of the "**Local path**" to the charts in the "Chart Catalog" section. Then click the "**Chart Files**" tab, then click "**Add Directory ...**" and browse to the same directory where the charts were downloaded. Click "**OK**". OpenCPN will scan all the charts and register them for use. (In a later version of the plugin this step will be done automatically but that requires a change to OpenCPN itself. So for now you have to do this step manually.)  
 * Click on **Options > Charts > Chart Files Tab**, and "**Add**" your new directories. 
 ![Chart Files Tab - Add Directory]
@@ -76,7 +77,7 @@ After you have downloaded the charts for the catalog then you must tell OpenCPN 
 
 If this is the only catalog you want then you are ready to return back to OpenCPN and start navigating with your new charts. If you want more charts from a different catalog just click the "**Chart Downloader**" tab and add another catalog and get the charts.
 
-**NOTE: BE SURE TO ADD EACH CHART DIRECTORY TO THE CHART FILES TAB. OTHERWISE OpenCPN WILL NOT SEE THE CHARTS.**
+**NOTE:** Be sure to add each Chart Directory to the Chart Files Tab, otherwise OpenCPN will not know where the Charts are located.
 
 ### 5 Chart Group Tab - Add Group and Select Path
 **Chart Groups:** Allow the user to create and activate specific groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc). When properly setup, use of Chart Groups will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through inactive chart directories and files that are not in the area, or that you do not need at that time.
