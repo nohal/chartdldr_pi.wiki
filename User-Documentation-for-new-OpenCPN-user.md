@@ -77,9 +77,21 @@ If this is the only catalog you want then you are ready to return back to OpenCP
 
 **NOTE: BE SURE TO ADD EACH CHART DIRECTORY TO THE CHART FILES TAB. OTHERWISE OpenCPN WILL NOT SEE THE CHARTS.**
 
+### 5 Other Actions needed to enable use of downloaded Charts
+Now you have the charts you'd like to use, all downloaded to some specific locations. 
+* **Chart Files:** Advise OpenCPN where to look for chart directories, shortening "Scan Entire Chart Database".
+* **Chart Groups:** Configure Chart Groups so that it is easy to activate similar groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc) for use. Properly setup, this will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through unused files that are not in the area, or that you haven't selected to be active.
 
+To complete these two operations, please do the following: 
+* Click on **Options > Charts > Chart Files Tab**, and "**Add**" your new directories. 
+![14-Chart-File](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/14-Chart-File.png)
+* Click on **Options > Charts > Chart Group Tab** and "**Add**" a new Chart Group for each geographic or chart type and then add the appropriate chart directory(s) to the new group.
+Then when using the program you can right mouse click, Select Chart Group and then pick which Chart Group to use.
+![14-Chart-Group](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/14-Chart-Group.png)
 
+For more information about Chart Directory Tab and Chart Group Tab please see the main OpenCPN Documentation.
 
+===========
 
 Once the "**Add**" button settings for source Catalog and destination directory have been accepted the Catalog will appear in the upper window. Selection of "**Update**" button will prompt the new Catalog to query for a current List of Charts (xml file) which will appear in the lower window.
 The bottom section has the "**List of Charts**" for the highlighted "**Chart Catalog**" in the upper window. Specific charts can be selected for "**Download**" by checking the boxes or right mouse click in the bottom window area and selecting an appropriate action.
@@ -137,16 +149,3 @@ Downloading .... If there is a chart which fails, uncheck it, restart download a
 ### 13 Add New Custom Catalog
 "**Add**" new "Custom" (radio button) Chart Catalog. Note that the Name, URL and Chart directory are completed manually. The **Browse** window for selection of the destination directory is shown. The rest of the custom operation is very similar to "**Predefined**" operation, however note that the URL and Destination directories have to be selected very carefully.
 
-### 14 Other Actions needed to enable use of downloaded Charts
-Now you have the charts you'd like to use, all downloaded to some specific locations. 
-* **Chart Files:** Advise OpenCPN where to look for chart directories, shortening "Scan Entire Chart Database".
-* **Chart Groups:** Configure Chart Groups so that it is easy to activate similar groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc) for use. Properly setup, this will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through unused files that are not in the area, or that you haven't selected to be active.
-
-To complete these two operations, please do the following: 
-* Click on **Options > Charts > Chart Files Tab**, and "**Add**" your new directories. 
-![14-Chart-File](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/14-Chart-File.png)
-* Click on **Options > Charts > Chart Group Tab** and "**Add**" a new Chart Group for each geographic or chart type and then add the appropriate chart directory(s) to the new group.
-Then when using the program you can right mouse click, Select Chart Group and then pick which Chart Group to use.
-![14-Chart-Group](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/14-Chart-Group.png)
-
-For more information about Chart Directory Tab and Chart Group Tab please see the main OpenCPN Documentation.
