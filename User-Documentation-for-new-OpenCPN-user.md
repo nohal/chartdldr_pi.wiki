@@ -56,7 +56,7 @@ Now you will see the Chart Catalog listed in the Catalogs section. Note that it 
 ![After Update Chart Catalog]
 (http://tgp-architects.com/chartdldr/06-AfterUpdate.png)
 ### 3. Download Charts
-Clock the "**Download selected charts**" button. Each chart will be downloaded separately. A progress box will pop as each chart is downloaded. If any charts do not download correctly a warning will pop up at the end. Charts that have been downloaded successfully will show as "Up to Date". Sometimes a slow internet connection will cause a chart not to download, shown as "New". You can just click the "**Download selected charts**" button again and any missed charts will be attempted again. 
+Clock the "**Download selected charts**" button. Each chart will be downloaded separately. A progress box will pop as each chart is downloaded. If any charts do not download correctly a warning will pop up at the end. Charts that have been downloaded successfully will change from a status of "New" to "Up to Date". Sometimes a slow internet connection will cause a chart not to download, a Status of "New". You can just click the "**Download selected charts**" button again and any missed charts will be attempted again. 
 
 ![After Download Charts]
 (http://tgp-architects.com/chartdldr/07-AfterDownload.png)
