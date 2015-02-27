@@ -70,6 +70,9 @@ A reminder box will pop up to tell you that you have to notify OpenCPN where to 
 ### 4. Chart Files Tab - Add Directory
 After you have downloaded the charts for the catalog then you must tell OpenCPN where to find the charts. To do that make a note of the "**Local path**" to the charts in the "Chart Catalog" section. Then click the "**Chart Files**" tab. Then click the "**Add Directory ...**" button. Browse to the same directory where the charts were downloaded and click "**OK**". OpenCPN will scan all the charts and register them for use. (In a later version of the plugin this step will be done automatically but that requires a change to OpenCPN itself. So for now you have to do this step manually.)
 
+![Chart Files Tab - Add Directory]
+(http://tgp-architects.com/chartdldr/10-Chart-Files.png)
+
 If this is the only catalog you want then you are ready to return back to OpenCPN and start navigating with your new charts. If you want more charts from a different catalog just click the "**Chart Downloader**" tab and add another catalog and get the charts.
 
 **NOTE: BE SURE TO ADD EACH CHART DIRECTORY TO THE CHART FILES TAB. OTHERWISE OpenCPN WILL NOT SEE THE CHARTS.**
