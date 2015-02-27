@@ -80,14 +80,16 @@ If this is the only catalog you want then you are ready to return back to OpenCP
 **NOTE:** Be sure to add each Chart Directory to the Chart Files Tab, otherwise OpenCPN will not know where the Charts are located.
 
 ### 5 Chart Group Tab - Add Group and Select Path
-**Chart Groups:** Allow the user to create and activate specific groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc). When properly setup, use of Chart Groups will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through inactive chart directories and files that are not in the area, or that you do not need at that time.
+**Chart Groups:** Allow the user to create and activate specific groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc). When properly setup, use of Chart Groups will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through inactive chart directories and files that are not in the area, chart type or that you do not need at that time.
 
 * Click on **Options > Charts > Chart Group Tab** and "**Add**" a new Chart Group for each geographic or chart type and then add the appropriate chart directory(s) to the new group.
 Then when using the program you can right mouse click, Select Chart Group and then pick which Chart Group to use.
 ![10-Chart-Group](http://tgp-architects.com/chartdldr/10-Chart-Group.png)
 For more information about Chart Directory Tab and Chart Group Tab please see the main OpenCPN Documentation.
 
-===========
+
+
+++++++++++++++++
 
 Once the "**Add**" button settings for source Catalog and destination directory have been accepted the Catalog will appear in the upper window. Selection of "**Update**" button will prompt the new Catalog to query for a current List of Charts (xml file) which will appear in the lower window.
 The bottom section has the "**List of Charts**" for the highlighted "**Chart Catalog**" in the upper window. Specific charts can be selected for "**Download**" by checking the boxes or right mouse click in the bottom window area and selecting an appropriate action.
