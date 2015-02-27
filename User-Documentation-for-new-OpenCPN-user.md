@@ -68,7 +68,7 @@ A reminder box will pop up to tell you that you have to notify OpenCPN where to 
 (http://tgp-architects.com/chartdldr/08-AfterDownloading.png)
 
 ### 4. Chart Files Tab - Add Directory
-After you have downloaded the charts for the catalog then you must tell OpenCPN where to find the charts. To do that make a note of the "**Local path**" to the charts in the "Chart Catalog" section. Then click the "**Chart Files**" tab. Then click the "**Add Directory ...**" button. Browse to the same directory where the charts were downloaded and click "**OK**". OpenCPN will scan all the charts and register them for use. (In a later version of the plugin this step will be done automatically but that requires a change to OpenCPN itself. So for now you have to do this step manually.)
+After you have downloaded the charts for the catalog then you must tell OpenCPN where to find the charts. To do that make a note of the "**Local path**" to the charts in the "Chart Catalog" section. Then click the "**Chart Files**" tab, then click "**Add Directory ...**" and browse to the same directory where the charts were downloaded. Click "**OK**". OpenCPN will scan all the charts and register them for use. (In a later version of the plugin this step will be done automatically but that requires a change to OpenCPN itself. So for now you have to do this step manually.)  **Chart Files** This list of chart directories directs OpenCPN to scan certain directories, shortening "Scan Entire Chart Database" process.
 
 ![Chart Files Tab - Add Directory]
 (http://tgp-architects.com/chartdldr/09-Chart-File.png)
@@ -77,10 +77,8 @@ If this is the only catalog you want then you are ready to return back to OpenCP
 
 **NOTE: BE SURE TO ADD EACH CHART DIRECTORY TO THE CHART FILES TAB. OTHERWISE OpenCPN WILL NOT SEE THE CHARTS.**
 
-### 5 Other Actions needed to enable use of downloaded Charts
-Now you have the charts you'd like to use, all downloaded to some specific locations. 
-* **Chart Files:** Advise OpenCPN where to look for chart directories, shortening "Scan Entire Chart Database".
-* **Chart Groups:** Configure Chart Groups so that it is easy to activate similar groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc) for use. Properly setup, this will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through unused files that are not in the area, or that you haven't selected to be active.
+### 5 Chart Group Tab - Add Group and Select Path
+**Chart Groups:** Allow the user to create and activate specific groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc). When properly setup, use of Chart Groups will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through inactive chart directories and files that are not in the area, or that you do not need at that time.
 
 To complete these two operations, please do the following: 
 * Click on **Options > Charts > Chart Files Tab**, and "**Add**" your new directories. 
