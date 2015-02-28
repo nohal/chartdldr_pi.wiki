@@ -98,17 +98,16 @@ Select "**Add**" button, a dialog with file directory structure which can be exp
 (http://tgp-architects.com/chartdldr/12-Add-Edit-Custom-Chart-Source.png)
 
 ### 16. Three charts downloaded with "**Show local files**" Menu
-Here the first three charts are shown "_Up to Date_" and the button "**Show Local Files**" has been pressed to cause the Destination Folder to open in a separate window.
-**Right Mouse Click** in Chart Window will open a selector window with choices for "**Select all**","**Select none**", "**Select new**", "**Select update**", "**Invert selection**". The user can use these tools as appropriate.
-We have downloaded three "US_RNC_Region_02" (raster) charts by "**Adding**" the Region 02 Catalog to the top window, "**Updating**" it to show the List of Charts below, then selecting some charts and "**Downloading**". Now we are going to do the same thing for US_ENC_Region_02 Charts (Vector charts) again, "**Adding**" a new Catalog, using "**Predefined**" radio button.
+The button **Show Local Files** has been pressed to cause the Destination Folder to open in a separate window, which allows the user to check files and directories easily.
 ![Show local files]
 (http://tgp-architects.com/chartdldr/16-Show-Local-Files.png)
 
 
+**Right Mouse Click** in Chart Window will open a selector window with choices for "**Select all**","**Select none**", "**Select new**", "**Select update**", "**Invert selection**". The user can use these tools as appropriate.
+We have downloaded three "US_RNC_Region_02" (raster) charts by "**Adding**" the Region 02 Catalog to the top window, "**Updating**" it to show the List of Charts below, then selecting some charts and "**Downloading**". Now we are going to do the same thing for US_ENC_Region_02 Charts (Vector charts) again, "**Adding**" a new Catalog, using "**Predefined**" radio button.
 
-![ENC Add New Predefined Chart Source](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/10-ENC-Add-New-Predefined-Chart-Source.png)
-### 10. ENC Add New Predefined Chart Source
-Hit "**Add"** in the upper window area, select US_ENC_Region_02 from the dropdown Catalog menu. Again the Name, URL and Chart Directory are Predefined. You just need to hit "**OK**". Then highlight "**US_ENC_Region_02**" and hit "**Update**" and the new charts in that catalog appear in the lower window.
+
+
 
 ![ENC Chart List Updated Charts checked](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/11-ENC-Chart-List-Updated-Charts-checked.png)
 ### 11. ENC Chart List Updated Charts checked
