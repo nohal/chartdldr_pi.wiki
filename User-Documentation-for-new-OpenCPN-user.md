@@ -79,7 +79,7 @@ If this is the only catalog you want then you are ready to return back to OpenCP
 
 **NOTE:** Be sure to add each Chart Directory to the Chart Files Tab, otherwise OpenCPN will not know where the Charts are located.
 
-### 5 Chart Group Tab - Add Group and Select Path
+### 5. Chart Group Tab - Add Group and Select Path
 **Chart Groups:** Allow the user to create and activate specific groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc). When properly setup, use of Chart Groups will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through inactive chart directories and files that are not in the area, chart type or that you do not need at that time.
 
 * Click on **Options > Charts > Chart Group Tab** and "**Add**" a new Chart Group for each geographic or chart type, type the name for the group, and then add the appropriate chart directory(s) to the new group.
@@ -88,38 +88,17 @@ Then when using the charting program you can right mouse click, then select whic
 For more information about Chart Directory Tab and Chart Group Tab please see the main OpenCPN Documentation.
 
 
-
-++++++++++++++++
-
-Once the "**Add**" button settings for source Catalog and destination directory have been accepted the Catalog will appear in the upper window. Selection of "**Update**" button will prompt the new Catalog to query for a current List of Charts (xml file) which will appear in the lower window.
-The bottom section has the "**List of Charts**" for the highlighted "**Chart Catalog**" in the upper window. Specific charts can be selected for "**Download**" by checking the boxes or right mouse click in the bottom window area and selecting an appropriate action.
-Let's step through this to see how it works.
-
 ![Add New Predefined Chart Source]
-(https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/2-Add-New-Predefined-Chart-Source.png)
-### 2. Add New Predefined Chart Source
-Select "**Add**" button, then select a "Predefined" Catalog from the Catalog dropdown menu.You may scroll to the bottom and observe, but for learning purposes, pick thee first one "US RNC Region 02". Hit **Enter** to select.
+(http://tgp-architects.com/chartdldr/11-Add-New-Predefined-Chart-Source.png)
+### 6. Add New Predefined Chart Source
+Select "**Add**" button, a dialog with file directory structure which can be expanded will pop up. Selecting the default "Predefined" Tab will use a predefined directory using the chart destination path set under Preferences.
 
-![OK Predefined Chart Directory is Set Automatically]
-(https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/3-OK-Predefined-Chart-Directory-Set-Automatically.png)
-### 3. OK Predefined Chart Directory Set Automatically
-Since the "**Predefined**" radio button is selected, the Name and URL and destination chart directory are predetermined. Just continue with "**OK**". Note that a "..Charts/RNC/US_Region 02" directory is created. For Windows users, the predefined Chart directory will be under ProgramData/OpenCpn adjacent to other Opencpn data.
 
-![OK Predefined Chart Directory is Set Automatically](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/4-OK-Predefined-Chart-Dir-Set-Automatically-frame.png)
-### 4. OK Predefined Chart Directory Set Automatically
-This is a closer view of the menu for better inspection.
+![Edit New Custom Chart Source]
+(http://tgp-architects.com/chartdldr/12-Edit-Add-Custom-Chart-Source.png)
+### 7. Add New Predefined Chart Source
+Select "**Add**" button, a dialog with file directory structure which can be expanded will pop up. Selecting the default "Predefined" Tab will use a predefined directory using the chart destination path set under Preferences.
 
-![Catalog Entered](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/5-Catalog-Entered.png)
-### 5. Catalog Entered
-Here the "RNC_Catalog_02_Region.." has been entered into the top window. The catalog "Add" date is shown, and by pulling out the Options window you can see the full destination pathname.  Next you must highlight the Catalog, so that "**Update**" button becomes active.
-
-![Chart List Updated Charts checked](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/6-Chart-List-Updated-Charts-checked.png)
-### 6. Chart List Updated and Charts checked
-When the "Update" Button to the right of the upper window is selected, the Chart List below will be freshly populated. window. Select the top three charts for "Newport", "Approaches to New York" and "Cape Sable". Hit "**Download Selected Charts**" Now several download windows may pop up as these charts are downloaded.
-
-![Downloading Charts](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/7-Downloading-Charts.png)
-### 7. Downloading Charts
-Downloading...multiple charts can take quite awhile.
 
 ![Downloading Charts](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/8-Downloading-Charts.png)
 ### 8. Downloading Charts
