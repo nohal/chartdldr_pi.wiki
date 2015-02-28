@@ -83,7 +83,7 @@ Click on **Options > Charts > Chart Files Tab**, and "**Add**" your new director
 
 If this is the only catalog you want then you are ready to return back to OpenCPN and start navigating with your new charts. If you want more charts from a different catalog just click the "**Chart Downloader**" tab and add another catalog and get the charts.
 
-**NOTE:****_ Be sure to add each Chart Directory to the Chart Files Tab, otherwise OpenCPN will not know where the Charts are located.**
+**NOTE: _Be sure to add each Chart Directory to the Chart Files Tab, otherwise OpenCPN will not know where the Charts are located._**
 
 ### 6. Chart Group Tab - Add Group and Select Path
 **Chart Groups:** Allow the user to create and activate specific groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc). When properly setup, use of Chart Groups will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through inactive chart directories and files that are not in the area, chart type or that you do not need at that time.
