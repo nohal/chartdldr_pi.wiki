@@ -97,8 +97,8 @@ Select "**Add**" button, a dialog with file directory structure which can be exp
 ![Add-Edit New Custom Chart Source]
 (http://tgp-architects.com/chartdldr/12-Add-Edit-Custom-Chart-Source.png)
 
-### 16. Three charts downloaded with "**Show local files**" Menu
-The button **Show Local Files** has been pressed to cause the Destination Folder to open in a separate window, which allows the user to check files and directories easily.
+### 16. Show local files Button
+The button **Show Local Files** on the lower left has been pressed to cause the Destination Folder to open in a separate window, which allows the user to check files and directories easily.
 ![Show local files]
 (http://tgp-architects.com/chartdldr/16-Show-Local-Files.png)
 
