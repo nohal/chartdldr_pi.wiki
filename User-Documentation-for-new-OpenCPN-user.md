@@ -101,37 +101,22 @@ This reminder notice will appear about updating your Chart Files and adding new 
 ![Add-Edit New Custom Chart Source]
 (http://tgp-architects.com/chartdldr/13-Chart-File-Notice.png)
 
-### 8. Add or Edit "Custom Tab" Chart Source
-![Add-Edit New Custom Chart Source]
-(http://tgp-architects.com/chartdldr/13-Chart-File-Notice.png)
-**Right Mouse Click** in Chart Window will open a selector window with choices for "**Select all**","**Select none**", "**Select new**", "**Select update**", "**Invert selection**". The user can use these tools as appropriate.
-We have downloaded three "US_RNC_Region_02" (raster) charts by "**Adding**" the Region 02 Catalog to the top window, "**Updating**" it to show the List of Charts below, then selecting some charts and "**Downloading**". Now we are going to do the same thing for US_ENC_Region_02 Charts (Vector charts) again, "**Adding**" a new Catalog, using "**Predefined**" radio button.
+### 8. Chart File Status Selection
+**Right Mouse Click** in Chart Window will open a selector window with choices for "**Select all**","**Select none**", "**Select new**", "**Select update**", "**Invert selection**". The user can use these tools as appropriate to select similar status charts for download, update, etc.
+![Chart File Status Selection]
+(http://tgp-architects.com/chartdldr/15-Chart-Status-Selection.png)
 
 ### 9. Show Local Files Button
 The button **Show Local Files** on the lower left has been pressed to cause the Destination Folder to open in a separate window, which allows the user to check files and directories easily.
 ![Show local files]
 (http://tgp-architects.com/chartdldr/16-Show-Local-Files.png)
 
+### 10. ENC Chart List Updated Charts checked
+![ENC Chart List Updated Charts checked]
+(https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/11-ENC-Chart-List-Updated-Charts-checked.png)
 
-
-
-
-
-
-
-![ENC Chart List Updated Charts checked](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/11-ENC-Chart-List-Updated-Charts-checked.png)
-### 11. ENC Chart List Updated Charts checked
-
-Now select several charts with your mouse or by using right click. Then select "**Download selected Charts**" and the Chart Downloader will start progressively downloading. 
-
-Suggestions:
+### 11. Suggestions:
 When downloading, if there is a chart which fails, uncheck it, download and then try downloading the problem chart.
 
-![Download Selected Charts](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/12-Download-Selected-Charts.png)
-### 12. Download Selected Charts
-Downloading .... If there is a chart which fails, uncheck it, restart download and then try downloading the problem chart.
 
-![Add New Custom Catalog](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/13-Add-New-Custom-Catalog.png)
-### 13 Add New Custom Catalog
-"**Add**" new "Custom" (radio button) Chart Catalog. Note that the Name, URL and Chart directory are completed manually. The **Browse** window for selection of the destination directory is shown. The rest of the custom operation is very similar to "**Predefined**" operation, however note that the URL and Destination directories have to be selected very carefully.
 
