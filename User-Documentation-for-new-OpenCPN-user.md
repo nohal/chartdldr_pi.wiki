@@ -109,7 +109,7 @@ This reminder notice will appear about updating your Chart Files and adding new 
 (http://tgp-architects.com/chartdldr/13-Chart-File-Notice.png)
 
 ### 9. Chart File Status Selection
-**Right Mouse Click** in Chart Window will open a selector window with choices for "**Select all**","**Select none**", "**Select new**", "**Select update**", "**Invert selection**". The user can use these tools as appropriate to select similar status charts for download, update, etc.
+**Right Mouse Click** in Chart Window will open a selector window with choices for "**Select all**","**Deselect all**", "**Select update**", "**Invert selection**","**Select new**". The user can use these tools as appropriate to select similar status charts for download, update, etc.
 ![Chart File Status Selection]
 (http://tgp-architects.com/chartdldr/15-Chart-Status-Selection.png)
 
@@ -118,11 +118,7 @@ The button **Show Local Files** on the lower left has been pressed to cause the 
 ![Show local files]
 (http://tgp-architects.com/chartdldr/16-Show-Local-Files.png)
 
-### 11. ENC Chart List Updated Charts checked
-![ENC Chart List Updated Charts checked]
-(https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/11-ENC-Chart-List-Updated-Charts-checked.png)
-
-### 12. Suggestions:
+### 11. Suggestions:
 When downloading, if there is a chart which fails, uncheck it, download and then try downloading the problem chart.
 
 
