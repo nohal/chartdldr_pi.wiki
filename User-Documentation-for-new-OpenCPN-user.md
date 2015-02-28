@@ -87,27 +87,21 @@ Then when using the charting program you can right mouse click, then select whic
 ![10-Chart-Group](http://tgp-architects.com/chartdldr/10-Chart-Group.png)
 For more information about Chart Directory Tab and Chart Group Tab please see the main OpenCPN Documentation.
 
-
+### 6. Add New "Predefined Tab" Chart Source
+Select "**Add**" button, a dialog with file directory structure which can be expanded will pop up. Selecting the default "Predefined" Tab will use a predefined directory using the chart destination path set under Preferences.
 ![Add New Predefined Chart Source]
 (http://tgp-architects.com/chartdldr/11-Add-New-Predefined-Chart-Source.png)
-### 6. Add New Predefined Chart Source
-Select "**Add**" button, a dialog with file directory structure which can be expanded will pop up. Selecting the default "Predefined" Tab will use a predefined directory using the chart destination path set under Preferences.
 
+### 7. Add or Edit "Custom Tab" Chart Source
+Select "**Add**" button, a dialog with file directory structure which can be expanded will pop up. Selecting the "Custom Tab" will allow use of a custom chart destination directory. After a new "Predefined" Chart Catalog has been entered, it automatically becomes "Custom" allowing editing by the user.
+![Add-Edit New Custom Chart Source]
+(http://tgp-architects.com/chartdldr/12-Add-Edit-Custom-Chart-Source.png)
 
-![Edit New Custom Chart Source]
-(http://tgp-architects.com/chartdldr/12-Edit-Add-Custom-Chart-Source.png)
-### 7. Add New Predefined Chart Source
-Select "**Add**" button, a dialog with file directory structure which can be expanded will pop up. Selecting the default "Predefined" Tab will use a predefined directory using the chart destination path set under Preferences.
-
-
-![Downloading Charts](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/8-Downloading-Charts.png)
-### 8. Downloading Charts
-Downloading can be as simple as that with Chartdldr, however you will find that there is more to learn about downloading and using charts, because you need to setup Directory pointers to your chart folders and to define Chart Groups and add folders to the groups. This is described in the OpenCPN manual more completely.
 
 ![Three charts downloaded with show local files](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/9-Three-charts-downloaded-with-show-local-files.png)
 ### 9. Three charts downloaded with "**Show local files**" Menu
 Here the first three charts are shown "_Up to Date_" and the button "**Show Local Files**" has been pressed to cause the Destination Folder to open in a separate window.
-**Right Mouse Click** in Chart Window will open a selector window with choices for "**Select all**","S**elect none**", "**Select new**", "**Select update**", "**Invert selection**". The user can use these tools as appropriate.
+**Right Mouse Click** in Chart Window will open a selector window with choices for "**Select all**","**Select none**", "**Select new**", "**Select update**", "**Invert selection**". The user can use these tools as appropriate.
 We have downloaded three "US_RNC_Region_02" (raster) charts by "**Adding**" the Region 02 Catalog to the top window, "**Updating**" it to show the List of Charts below, then selecting some charts and "**Downloading**". Now we are going to do the same thing for US_ENC_Region_02 Charts (Vector charts) again, "**Adding**" a new Catalog, using "**Predefined**" radio button.
 
 ![ENC Add New Predefined Chart Source](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/10-ENC-Add-New-Predefined-Chart-Source.png)
@@ -116,7 +110,11 @@ Hit "**Add"** in the upper window area, select US_ENC_Region_02 from the dropdow
 
 ![ENC Chart List Updated Charts checked](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/11-ENC-Chart-List-Updated-Charts-checked.png)
 ### 11. ENC Chart List Updated Charts checked
-Now select several charts with your mouse or by using right click. Then select "**Download selected Charts**" and the Chart Downloader will start progressively downloading. If there is a chart which fails, uncheck it, download and then try downloading the problem chart.
+
+Now select several charts with your mouse or by using right click. Then select "**Download selected Charts**" and the Chart Downloader will start progressively downloading. 
+
+Suggestions:
+When downloading, if there is a chart which fails, uncheck it, download and then try downloading the problem chart.
 
 ![Download Selected Charts](https://github.com/rgleason/chartdldr_pi/blob/Add-Wiki-Images/images/12-Download-Selected-Charts.png)
 ### 12. Download Selected Charts
