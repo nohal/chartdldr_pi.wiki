@@ -25,29 +25,34 @@
 **Default Path to Charts:** 
 The first option controls the location of downloaded charts. The Chart Downloader will "recommend" a chart location in the "Default Path to Charts" option. You can use the recommended path or you can use the Browse button to select any path where your downloaded charts will be stored. OpenCPN does not care where you put your charts but you have to tell it where they are so remember what path you have selected as you will need this information after downloading charts. OpenCPN does not care where you put your charts but you have to tell it where they are. So make note of the default chart directory you select as you will need to know this after downloading charts.
 
-![Add New Chart Catalog Source]
-(http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
-
 **Chart Catalogs:**
 The Chart Downloader relies on catalogs of charts. A catalog is typically an XML file containing the names of charts along with the most recent chart update date and time. The catalog also gives the internet address of the actual chart data. So before downloading any charts we first have to download one or more chart catalogs. Below is the typical Add Catalog dialog window. We will explain its use below.
+
+![Add New Chart Catalog Source]
+(http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
 
 Catalogs are provided by the chart source provider (e.g. NOAA in the USA). When a catalog is loaded the Chart Downloader automatically scans the existing charts on your computer looking for updates or new charts listed in the catalog. The options to automatically select "All updated charts" and "All new charts" means that during the automatic scan any new or updated charts will be automatically flagged for downloading. Usually you want to select both of these options. If necessary you can change them later by returning to Options > Plugins > Chart Downloader.
 
 **Downloading Charts:**
 Once the plugin is enabled and preferences selected we can download some charts. After that we will explain in detail all the buttons and features. Unlike many plugins the Chart Downloader does not appear on the tool bar. It is located on a tab under the Options > Charts section.
 
-This is what the plugin looks like when first opened by clicking Options > Charts > Chart Downloader:
 
+
+### 2. Chart Downloader Tab
+This is what the plugin looks like when first opened by clicking Options > Charts > Chart Downloader:
 ![Chart Downloader Tab]
 (http://tgp-architects.com/chartdldr/03-Chart-Downloader-Tab-First-Time.png)
-### 2. Chart Downloader Tab
+
 Overview: This screen has two sections.
 The top section is for Chart Catalogs. A Chart Catalog will be provided by each supplier of charts. Some chart sources provide many different catalogs. For example, in the USA NOAA provides chart catalogs for each state, region and Coast Guard district. NOAA also supplies a large catalog of all their charts. There are separate raster (RNC) and vector (ENC) NOAA chart catalogs. Other countries may provide similar chart catalogs. The first step in getting new charts is to select the appropriate Chart Catalog. Please read the next item **Add Catalog** 
 
+
+### 3. Add Catalog
+Click the "**Add**" button to get the "**New chart source**" dialog. 
 ![Add New Chart Catalog Source]
 (http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
-### 3. Add Catalog
-Click the "**Add**" button to get the "**New chart source**" dialog. There are "**Predefined**" catalogs from several sources. The catalogs are organized similar to folders in a directory. Open each folder to see subfolders. Open subfolders to see catalogs. Select any catalog you like by clicking the catalog description. After clicking the catalog the "**Chart Directory**" will be automatically filled in. This is the directory on your computer where the catalog and the charts for this catalog will be downloaded. If the recommended directory is acceptable click "**OK**". Otherwise you can use the "**Browse**" button to browse to another directory where you want the catalog and charts to be kept. Make a note of the Chart Directory as you will need this information later. Once you are happy with the Chart Directory click "**OK**".
+
+There are "**Predefined**" catalogs from several sources. The catalogs are organized similar to folders in a directory. Open each folder to see subfolders. Open subfolders to see catalogs. Select any catalog you like by clicking the catalog description. After clicking the catalog the "**Chart Directory**" will be automatically filled in. This is the directory on your computer where the catalog and the charts for this catalog will be downloaded. If the recommended directory is acceptable click "**OK**". Otherwise you can use the "**Browse**" button to browse to another directory where you want the catalog and charts to be kept. Make a note of the Chart Directory as you will need this information later. Once you are happy with the Chart Directory click "**OK**".
 
 ![Please Update Catalog]
 (http://tgp-architects.com/chartdldr/05-PleaseUpdate.png)
