@@ -13,11 +13,16 @@ Options > Plugins > Chartdldr > Preferences.
 ![Preferences]
 (http://tgp-architects.com/chartdldr/02-Preferences.png)
 
-There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows selection of "Predefined" option will cause the charts too always be placed in 
+###2. Existing Users have Two Options
+There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows selection of "Predefined" option will cause the charts too always be placed in the pathway defined under preferences which is in the form of: 
 
-`C:\\ProgramData\\opencpn\\Charts`
+`C:/Users/[All Users] or [User Name]/opencpn/Charts`
 
-with RNC (Raster BSB) and ENC (Vector) charts being placed in subdirectories below "Charts". The "Predefined" Chart Catalog generally always uses this path: C:\\ProgramData\\opencpn\\Charts
+with RNC (Raster BSB) and ENC (Vector) charts being placed in subdirectories below "Charts". 
+
+Existing users can set the **"Default Path to Charts"** under  to:
+1. Their existing Chart directory.
+2. Accept the suggested directory of this form `C:/Users/[All Users] or [User Name]/opencpn/Charts`
 
 ### 2. Why locate the main Chart Folder here?
 
