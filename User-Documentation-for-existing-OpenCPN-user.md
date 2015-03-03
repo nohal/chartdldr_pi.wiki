@@ -20,9 +20,11 @@ There are several options for existing users, however the first task is to under
 
 with RNC (Raster BSB) and ENC (Vector) charts being placed in subdirectories below "Charts". 
 
-Existing users can set the **"Default Path to Charts"** to:
+Existing users can set the **"Default Path to Charts"** under the plugin **Preferences** to:
+
 1. Their existing Chart directory.
-1. Accept the suggested directory of this form `C:/Users/[All Users] or [User Name]/opencpn/Charts`
+
+2. Accept the suggested directory of this form `C:/Users/[All Users] or [User Name]/opencpn/Charts`
 
 ### 2. Why locate the main Chart Folder here?
 
