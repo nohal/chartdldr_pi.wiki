@@ -26,7 +26,7 @@ Existing users can set the **"Default Path to Charts"** under the plugin **Prefe
 
 2. Accept the suggested directory of this form `C:/Users/[All Users] or [User Name]/opencpn/Charts`
 
-### 2. Why locate the main Chart Folder here?
+### 3. Why locate the main Chart Folder here?
 
 `C:\\ProgramData\\opencpn\\Charts`
 
@@ -36,7 +36,7 @@ This location makes a considerable sense for most users, because all the data as
 
 which makes a backup of all Opencpn settings and user and plugin data quite easy. The program itself resides elsewhere.
 
-### 3. What is my current OpenCPN Chart Directory Structure?
+### 4. What is my current OpenCPN Chart Directory Structure?
 The key to this is looking into your Opencpn.ini file
 
 `C:\ProgramData\opencpn\opencpn.ini`
