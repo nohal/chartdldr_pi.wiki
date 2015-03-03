@@ -59,7 +59,7 @@ A Summary Example follows:
 > ```ChartDir12=C:\\Data-Dart\\Chart\\ENC-ROOT\\03Region^1588555144888>```
 #
 
-### Existing User Options for effective use of the Chart Downloader
+### 5. Existing User Options for effective use of the Chart Downloader
 If the existing Chart Directory structure is not using  
 
 `C:\\ProgramData\\opencpn\\Charts`
@@ -81,7 +81,7 @@ If the existing Chart Directory structure is not using
  + You will need to adjust all Chart Groups using the new ChartDirectories.
  + You will need to learn and use "Custom" Chart Catalogs.
 
-### Why change now?
+### 6. Why change now?
 1. OpenCPN Version 4.0 has been released.
 1. The plugin file structure has become more mature and is generally using ProgramData/OpenCPN
 1. It is a good time to organize your Chart Directory now before starting to use Chartdownloader in earnest.
