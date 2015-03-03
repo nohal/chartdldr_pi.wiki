@@ -1,6 +1,10 @@
 User Documentation for existing OpenCPN users
 
-### 1. Predefined" Directory Structure
+### 1. "Predefined" Directory Structure
+
+The "Predefined" Tab uses the "Path to Charts" defined under Options > Plugins > Chartdldr > Preferences
+
+
 There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows selection of "Predefined" option will cause the charts too always be placed in 
 
 `C:\\ProgramData\\opencpn\\Charts`
