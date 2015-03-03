@@ -6,7 +6,8 @@ The "Predefined" Tab in Add Catalog
 ![Add New Chart Catalog Source]
 (http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
 
-uses the "Default Path to Charts" defined under Options > Plugins > Chartdldr > Preferences
+uses the "Default Path to Charts" which is defined under 
+Options > Plugins > Chartdldr > Preferences
 ![Preferences]
 (http://tgp-architects.com/chartdldr/02-Preferences.png)
 
