@@ -37,7 +37,7 @@ This location makes a considerable sense for most users, because all the data as
 which makes a backup of all Opencpn settings and user and plugin data quite easy. The program itself resides elsewhere.
 
 ### 4. What is my current OpenCPN Chart Directory Structure?
-The key to this is looking into your Opencpn.ini file
+The key to this is looking into your Opencpn.ini file which, for Windows Users is usually located here:
 
 `C:/Users/[All Users] or [User Name]/opencpn.ini`
 
