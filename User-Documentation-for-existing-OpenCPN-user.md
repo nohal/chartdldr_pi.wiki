@@ -2,7 +2,7 @@ User Documentation for existing OpenCPN users
 
 ### 1. Settings for "Predefined" Tab Directory Structure
 
-The **"Predefined" Tab** in Add Catalog
+The **"Predefined" Tab** in **Options > Chart Downloader > Add Catalog**
 
 ![Add New Chart Catalog Source]
 (http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
