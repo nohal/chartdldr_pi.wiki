@@ -73,7 +73,9 @@ A reminder box will pop up to tell you that you have to notify OpenCPN where to 
 (http://tgp-architects.com/chartdldr/08-AfterDownloading.png)
 
 ### 5. Chart Files Tab - Add Directory
-**Chart Files:** is a list of chart directories that directs OpenCPN to scan certain directories, shortening "Scan Entire Chart Database" process.
+**Chart Files Tab:** is a list of chart directories that directs OpenCPN to scan certain directories, shortening "Scan Entire Chart Database" process. 
+
+Note: The **Options > Charts > Chart Files Tab** is a part of the main OpenCPN Program.
 
 After you have downloaded the charts for the catalog then you must tell OpenCPN where to find the charts. To do that make a note of the "**Local path**" to the charts in the "Chart Catalog" section. Then click the "**Chart Files**" tab, then click "**Add Directory ...**" and browse to the same directory where the charts were downloaded. Click "**OK**". OpenCPN will scan all the charts and register them for use. (In a later version of the plugin this step will be done automatically but that requires a change to OpenCPN itself. So for now you have to do this step manually.)  
 
@@ -87,6 +89,8 @@ If this is the only catalog you want then you are ready to return back to OpenCP
 
 ### 6. Chart Group Tab - Add Group and Select Path
 **Chart Groups:** Allow the user to create and activate specific groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc). When properly setup, use of Chart Groups will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through inactive chart directories and files that are not in the area, chart type or that you do not need at that time.
+
+Note: The **Options > Charts > Chart Group Tab** is a part of the main OpenCPN Program.
 
 Click on **Options > Charts > Chart Group Tab** and "**Add**" a new Chart Group for each geographic or chart type, type the name for the group, and then add the appropriate chart directory(s) to the new group.
 Then when using the charting program you can right mouse click, then select which Chart Group to use.
