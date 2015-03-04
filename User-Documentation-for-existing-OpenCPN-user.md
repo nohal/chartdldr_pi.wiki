@@ -43,7 +43,7 @@ The key to this is looking into your Opencpn.ini file which, for Windows Users i
 
 with a good Text Editor such as Note++.
  
-Suggestion: The order of the folders below is determined by when the Folder was added. If you would like to rearrange the order (as shown in the Chart File tab), you can manually edit this section, move the pathnames into the order you would like, renumber and save the ini file. When you renumber be sure to change the numbering to  be "01" "02" "03" up to "09" or the order will be shown incorrectly if you have more than nine directories listed. Changes to the folder order will not change anything in the "Chart Groups". However if you delete a folder the corresponding "Chart Group" may become empty.
+Suggestion: The order of the folders below is determined by when the Folder was added. If you would like to rearrange the order (as shown in the Chart File tab), you can manually edit this section, move the pathnames into the order you would like, renumber and save the ini file. If you have more than nine directories listed, when you renumber be sure to change the numbering to  be "01" "02" "03" up to "09" or the order will be shown incorrectly . Changes to the folder order will not change anything in the "Chart Groups". However if you delete a folder the corresponding "Chart Group" may become empty.
 
 A Summary Example follows:
 
