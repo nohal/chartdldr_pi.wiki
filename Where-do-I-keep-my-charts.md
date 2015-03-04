@@ -1,6 +1,6 @@
-##OpenCPN Documentation (changes)
-##under **"Installing Charts"**
-####**Where do I keep my charts ?**
+###OpenCPN Documentation
+###under **"Installing Charts"**
+####**Where do I keep my charts ?**  (Proposed Changes)
 The installation tells you to go to the **Options->Charts->Chart Files tab** to install charts.
 When you press the "**Add Directory**" button the default directory will be "**My Documents**" for Windows, and the users home directory, for Linux and Mac. These are good places to keep your charts. Create a **"Chart"** directory, and maybe some sub directories, to keep your charts in, and you can't go far wrong.
 
