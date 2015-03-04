@@ -14,7 +14,7 @@ Options > Plugins > Chartdldr > Preferences.
 (http://tgp-architects.com/chartdldr/02-Preferences.png)
 
 ###2. Existing Users have Two Options
-There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows Users, selection of the "Predefined" Tab option will cause the charts too always be placed in the pathway defined under preferences which is in the form of: 
+There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows Users, selection of the **Chart Downloader Tab > Add Catalog > "Predefined" Tab** option will cause the charts too always be placed in the pathway defined under preferences which is in the form of: 
 
 `C:/Users/[All Users] or [User Name]/opencpn/Charts`
 
