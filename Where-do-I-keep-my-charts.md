@@ -6,7 +6,7 @@ When you press the "**Add Directory**" button the default directory will be:
 * for Windows: "**My Documents**"  [c:/Users/[Username]/Documents]
 * for Linux and Mac: **Users home directory** 
 
-These are good places to keep your charts. We suggest you also create a **"Chart"** directory, and two sub directories, "RNC" and "ENC" to keep your charts in, and you can't go far wrong.
+These are good places to keep your charts. We suggest you also create a **"Chart"** directory, and two sub directories, **"RNC"** and **"ENC"** to keep your charts in, and you can't go far wrong.
 
 Seasoned users know where they want their charts.
 
