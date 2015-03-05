@@ -55,12 +55,12 @@ There are "**Predefined**" catalogs from several sources. The catalogs are organ
 
 ![Please Update Catalog]
 (http://tgp-architects.com/chartdldr/05-PleaseUpdate.png)
-Now you will see the Chart Catalog listed in the Catalogs section. Note that it will say (Please update first) under the "**Released**" column. Click the catalog name then click the "**Update**" button. The downloader will retrieve the catalog from the server. After the catalog is saved a list of charts will appear in the lower section. Each chart has a check box. If the box is checked then that chart is scheduled to be downloaded. By default any chart not downloaded already or a chart that is out of data will be checked. Usually this is what you want.
+Now you will see the Chart Catalog listed in the Catalogs section. Note that it will say (Please update first) under the "**Released**" column. Click the catalog name then click the "**Update**" button. The downloader will retrieve the catalog from the server. After the catalog is saved a list of charts will appear in the lower section. Each chart has a check box. If the box is checked then that chart is scheduled to be downloaded. Depending on the Preferences you selected earlier the boxes will be automatically checked. You can check or uncheck individual charts or use the right mouse button to check and uncheck groups of charts.
 
 ![After Update Chart Catalog]
 (http://tgp-architects.com/chartdldr/06-AfterUpdate.png)
 ### 4. Download Charts
-Clock the "**Download selected charts**" button. Each chart will be downloaded separately. A progress box will pop as each chart is downloaded. If any charts do not download correctly a warning will pop up at the end. Charts that have been downloaded successfully will change from a status of "New" to "Up to Date". Sometimes a slow internet connection will cause a chart not to download, a Status of "New". You can just click the "**Download selected charts**" button again and any missed charts will be attempted again. 
+Click the "**Download selected charts**" button. Each chart will be downloaded separately. A progress box will pop as each chart is downloaded. If any charts do not download correctly a warning will pop up at the end. Charts that have been downloaded successfully will change from a status of "New" to "Up to Date". Sometimes a slow internet connection will cause a chart not to download and the status will remain the same. You can just click the "**Download selected charts**" button again and any missed charts will be attempted again. 
 
 ![After Download Charts]
 (http://tgp-architects.com/chartdldr/07-AfterDownload.png)
