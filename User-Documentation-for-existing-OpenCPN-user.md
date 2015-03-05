@@ -26,7 +26,7 @@ Existing users can set the **"Default Path to Charts"** under the plugin **Prefe
 
 2. Accept the suggested directory of this form `C:/Users/[All Users] or [User Name]/opencpn/Charts`
 
-3. Accept the suggested directory given under "Installing Charts" which for Windows is 'My Documents/Charts' 
+3. Accept the suggested directory given by OpenCPN Manual "Where do I install My Charts?" which for Windows is 'My Documents/Charts' 
 
 ### 3. Why locate the main Chart Folder here?
 
