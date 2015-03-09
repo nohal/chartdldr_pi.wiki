@@ -44,7 +44,7 @@ That's pretty much all there is to setting up the downloader for existing charts
 
 Once you have everything set up the way you like there is a one-button update process available. It is labeled **Update All**. This button will update each catalog starting from the first one and then download any updated charts according to the Preferences check boxes. Usually this will be **All updated charts**. If you want to get all new charts automatically with one-button update then select **All new charts** in Preferences too.
 
-**IMPORTANT!! ** Every time you update charts you have to go to the Chart Files tab and select **Scan Charts and Update Database** then clock OK. If you forget to do this OpenCPN may show an old version of some charts. At some time in the future this extra step may be eliminated but until then it is very important.
+**IMPORTANT!!** Every time you update charts you have to go to the Chart Files tab and select **Scan Charts and Update Database** then clock OK. If you forget to do this OpenCPN may show an old version of some charts. At some time in the future this extra step may be eliminated but until then it is very important.
 
 
 ********************** BELOW HERE NEEDS MORE WORK ************************
