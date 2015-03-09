@@ -1,5 +1,9 @@
 User Documentation for existing OpenCPN users
 
+Existing OpenCPN users will no doubt already have charts and they may wish to have the downloader plugin keep their charts up to date. However, this is entirely optional. The existing behavior of OpenCPN is not affected by this plugin. You can continue to use manually download charts as before.
+
+Below we explain how the downloader works so that you can utilize it to automatically update your charts making it easier to get new charts and to keep them up to date with their online source.
+
 ### 1. Settings for "Predefined" Tab Directory Structure
 
 The **"Predefined" Tab** in **Options > Chart Downloader > Add Catalog**
