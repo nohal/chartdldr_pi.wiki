@@ -20,19 +20,20 @@ Assume you have entered the Default Path to Charts as C:\Users\Dan\Documents\Cha
 ![Add New Chart Catalog Source]
 (http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
 
-Many users will have all their existing raster charts stored in one folder called BSB_ROOT and vector charts in one folder called ENC_ROOT. In the above example there is be no BSB_ROOT folder and you may be wondering why not. The large .zip files from NOAA have BSB_ROOT or ENC_ROOT as their top level so it will be easier to combine multiple .zip files into a single directory structure. If you unzip all files into the same folder then all the chart files will be in one big folder called BSB_ROOT or ENC_ROOT. The downloader doesn't use these big zip files to reduce the size of downloads.
+Many users will have all their existing raster charts stored in one folder called BSB_ROOT and vector charts in one folder called ENC_ROOT. In the above example there is no BSB_ROOT folder and you may be wondering why not. The large .zip files from NOAA have BSB_ROOT or ENC_ROOT as their top level so it will be easier to combine multiple .zip files into a single directory structure. If you unzipped multiple files into the same folder then all the chart files will be in one big folder called BSB_ROOT or ENC_ROOT.
 
-If you already have charts in a folder called BSB_ROOT and you want to update it just click on the Browse button or edit the path in **Chart Directory** so that it points to the BSB_ROOT folder where region 2 charts are stored now. Then click OK and you are ready to update your region 2 raster charts.
+If you already have region 2 charts in a folder called BSB_ROOT and you want to update it just click on the Browse button or edit the path in **Chart Directory** so that it points to the BSB_ROOT folder where region 2 charts are stored now. Then click OK and you are ready to update your region 2 raster charts. No other charts will be updated.
 
-You can do the same thing for all the other predefined chart catalogs. Usually raster charts are in BSB_ROOT and vector charts are in ENC_ROOT. 
+You can do the same thing for any other predefined chart catalogs. Usually raster charts are in BSB_ROOT and vector charts are in ENC_ROOT. 
 
 ###2. Existing Users have Two Options
 
-You can either keep all your charts in their existing folders (typically two big folders called BSB_ROOT and ENC_ROOT) or you can keep each group of charts in separate folders. This latter choice is what the downloader does by default. It puts each new group of charts into a new folder. This makes it easier to define groups of charts in OpenCPN.
+You can either keep all your charts in their existing folders (typically two big folders called BSB_ROOT and ENC_ROOT) or you can keep each group of charts in separate folders. This latter choice is what the downloader does by default. It puts each new group of charts into a new folder beneath the **Default Path to Charts** in **Preferences**. This makes it easier to define groups of charts in OpenCPN.
 
-If you want to keep your charts in their existing folders then when adding each catalog change the **Chart Directory** so it points to the BSB_ROOT or ENC_ROOT or whatever folder your chart files are in.
+If you want to keep your charts in their existing folders then when adding each catalog change the **Chart Directory** so it points to the BSB_ROOT or ENC_ROOT or whatever folder your chart files are in now.
 
- you have to
+That's pretty much all there is to setting up the downloader for existing charts.
+
 There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows Users, selection of the **Options > Charts > Chart Downloader Tab > Add Catalog > "Predefined" Tab** option will cause the charts to always be placed in the pathway defined under preferences which is in the form of: 
 
 `C:/Users/[All Users] or [User Name]/opencpn/Charts`
