@@ -11,7 +11,7 @@ Below is the plugin preferences dialog. Get to it by **Options > Plugins > Chart
 
 The Default Path to Charts tells the downloader the top level folder where all your new charts are stored. This default path will be used along with any additional folders defined for each chart catalog to define the entire path to new charts. This may seem a little confusing at first so it may be easier to understand with an example.
 
-Let's assume you have entered the Default Path to Charts as C:\USERS\JOHN\CHARTS. If you want to get the chart catalog for NOAA raster charts for region 4 then all charts for this group will be placed in a folder called C:\USERS\JOHN\CHARTS\RNC\US_REGION04. After downloading there will be many folders in this path corresponding to each chart for region 4.
+Let's assume you have entered the Default Path to Charts as C:\users\All Users\opencpn\Charts. If you want to get the chart catalog for NOAA raster charts for region 4 then all charts for this group will be automatically placed in a folder called C:\users\All Users\opencpn\Charts\RNC\US_REGION04. After downloading there will be many subfolders in this folder corresponding to each chart for region 4.
 
 
 ### 1. Settings for "Predefined" Tab Directory Structure
