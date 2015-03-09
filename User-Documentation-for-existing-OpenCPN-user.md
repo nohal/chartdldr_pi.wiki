@@ -11,28 +11,36 @@ Below is the plugin preferences dialog. Get to it by **Options > Plugins > Chart
 ![Preferences]
 (http://tgp-architects.com/chartdldr/02-Preferences.png)
 
-Most existing users will want to select the check box labeled **All updated charts** so that is the default. This tells the downloader that you want to download any charts that are newer than the charts you have. You can also select **All new charts**. This will tell the downloader that we also want to automatically download any new charts that don't already exist.
+Most existing users will want to select the check box labeled **All updated charts** so that is the default. This tells the downloader that you want to download any charts that are newer than the charts you have. You can also select **All new charts**. This will tell the downloader that we also want to automatically download any new charts that don't already exist. Before selecting that we recommend that you read through this documentation and then decide if you need that option or not. Most users don't need to use that option.
 
-The Default Path to Charts tells the downloader the top level folder where all your charts are stored. This default path will be used along with any additional folders defined for each chart catalog to define the entire path to new charts. This may seem a little confusing at first so let's look at an example.
+The Default Path to Charts tells the downloader the top level directory where all your charts are or will be stored. This default path will be used along with any additional subdirectories defined for each chart catalog to define the entire path to charts. This may seem a little confusing at first so let's look at an example.
 
 Assume you have entered the Default Path to Charts as C:\Users\Dan\Documents\Charts. Then go to the "Predefined" charts tab by selecting **Options > Charts > Chart Downloader > Add Catalog** then select the "Predefined" tab. There you will find a tree of predefined chart catalogs. One of these is the **USA - NOAA and Inland Charts > RNC > by Region > Region 02 - Block Island, RI to Canadian Border**. If you click it you will see something like this:
 
 ![Add New Chart Catalog Source]
 (http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
 
-Many users will have all their existing raster charts stored in one folder called BSB_ROOT and vector charts in one folder called ENC_ROOT. In the above example there is no BSB_ROOT folder and you may be wondering why not. The large .zip files from NOAA have BSB_ROOT or ENC_ROOT as their top level so it will be easier to combine multiple .zip files into a single directory structure. If you unzipped multiple files into the same folder then all the chart files will be in one big folder called BSB_ROOT or ENC_ROOT.
+Many users will have all their existing raster charts stored in one directory called BSB_ROOT and vector charts in one directory called ENC_ROOT. In the above example there is no BSB_ROOT directory and you may be wondering why not. The large .zip files from NOAA have BSB_ROOT or ENC_ROOT as their top level so it will be easier to combine multiple .zip files into a single directory structure. If you unzipped multiple files into the same directory then all the chart files will be in one big directory called BSB_ROOT or ENC_ROOT.
 
-If you already have region 2 charts in a folder called BSB_ROOT and you want to update it just click on the Browse button or edit the path in **Chart Directory** so that it points to the BSB_ROOT folder where region 2 charts are stored now. Then click OK and you are ready to update your region 2 raster charts. No other charts will be updated.
+If you already have region 2 charts in a directory called BSB_ROOT and you want to update it just click on the Browse button or edit the path in **Chart Directory** so that it points to the BSB_ROOT directory where region 2 charts are stored now. Then click OK and you are ready to update your region 2 raster charts.
 
-You can do the same thing for any other predefined chart catalogs. Usually raster charts are in BSB_ROOT and vector charts are in ENC_ROOT. 
+No you are back at that the main plugin screen. Click the button on the right labeled **Update**. This will check your existing charts against the current NOAA region 2 database. Any existing charts that are out of date will be marked with a check box and the status will show **Update available**. Any charts in the NOAA catalog for region 2 not in your chart folder will show status as **New**. The rest will show status **Up to date**
+
+If you want to download the updated charts click the button at the bottom labeled **Download selected charts**.
+
+If the status shows **New** for every chart then you may not have gotten the chart directory right. You can edit the chart directory by clicking the button labeled **Edit...**. This brings up a dialog box similar to the Add Catalog button except you can edit the Name, URL and Chart Directory. Be careful if you change the URL because if the wrong URL is given the chart downloader will not be able to find the NOAA chart catalog.
 
 ###2. Existing Users have Two Options
 
-You can either keep all your charts in their existing folders (typically two big folders called BSB_ROOT and ENC_ROOT) or you can keep each group of charts in separate folders. This latter choice is what the downloader does by default. It puts each new group of charts into a new folder beneath the **Default Path to Charts** in **Preferences**. This makes it easier to define groups of charts in OpenCPN.
+You can keep all your charts in their existing directories (typically just two directories called BSB_ROOT and ENC_ROOT) or you can keep each group of charts in separate directories. This latter choice is what the downloader does by default. It puts each new group of charts into a new directory beneath the **Default Path to Charts** in **Preferences**. This makes it easier to define groups of charts in OpenCPN.
 
-If you want to keep your charts in their existing folders then when adding each catalog change the **Chart Directory** so it points to the BSB_ROOT or ENC_ROOT or whatever folder your chart files are in now.
+If you want to keep your charts in their existing directories then when adding each catalog change the **Chart Directory** so it points to the BSB_ROOT or ENC_ROOT or whatever directory your chart files are in now. If your existing charts are in two big directories (ENC_ROOT and BSB_ROOT) you may wish to add the catalogs ALL RNCs and ALL ENCs. Make sure the **Chart Directory** for each one points to the correct root directory. 
 
-That's pretty much all there is to setting up the downloader for existing charts.
+That's pretty much all there is to setting up the downloader for existing charts. Next we look at how to keep your chart catalogs up to date.
+
+###3. Existing Users have Two Options
+
+Whatever chart 
 
 There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows Users, selection of the **Options > Charts > Chart Downloader Tab > Add Catalog > "Predefined" Tab** option will cause the charts to always be placed in the pathway defined under preferences which is in the form of: 
 
