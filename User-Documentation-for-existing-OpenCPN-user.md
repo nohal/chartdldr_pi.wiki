@@ -4,6 +4,8 @@ The chart downloader plugin is a handy tool that can automatically keep your fre
 
 Existing OpenCPN users will no doubt already have charts and they may wish to have the downloader plugin keep these existing charts up to date. Below we explain how the downloader works so that you can utilize it to automatically update your existing charts making it easier and faster to get new charts and to keep them up to date with their online source.
 
+### 1. Settings for "Predefined" Tab Directory Structure
+
 Below is the plugin preferences dialog. Get to it by **Options > Plugins > Chartdldr > Preferences** after you enable the Chartdldr plugin.
 
 ![Preferences]
@@ -11,18 +13,11 @@ Below is the plugin preferences dialog. Get to it by **Options > Plugins > Chart
 
 The Default Path to Charts tells the downloader the top level folder where all your new charts are stored. This default path will be used along with any additional folders defined for each chart catalog to define the entire path to new charts. This may seem a little confusing at first so it may be easier to understand with an example.
 
-Let's assume you have entered the Default Path to Charts as C:\users\All Users\opencpn\Charts. If you want to get the chart catalog for NOAA raster charts for region 4 then all charts for this group will be automatically placed in a folder called C:\users\All Users\opencpn\Charts\RNC\US_REGION04. After downloading there will be many subfolders in this folder corresponding to each chart for region 4.
-
-
-### 1. Settings for "Predefined" Tab Directory Structure
-
-The **"Predefined" Tab** in **Options > Chart Downloader > Add Catalog**
+Let's assume you have entered the Default Path to Charts as C:\Users\Dan\Documents\Charts. Then go to the "Predefined" charts  by selecting **Options > Charts > Chart Downloader > Add Catalog** then select the "Predefined" tab. There you will find a tree of predefined chart catalogs. One of these is the **USA - NOAA and Inland Charts > RNC > by Region > Region 02 - Block Island, RI to Canadian Border** and you will see something like this:
 
 ![Add New Chart Catalog Source]
 (http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
 
-uses the **"Default Path to Charts"** which is under 
-**Options > Plugins > Chartdldr > Preferences**.
 
 
 Many users will have their existing charts stored in a folder called BSB_ROOT for raster and ENC_ROOT for vector charts. In the above example there will be no BSB_ROOT folder. So you may be wondering why not. The large .zip files from NOAA have BSB_ROOT or ENC_ROOT as their top level so that it is easier to combine multiple .zip files into a single directory structure. If you unzip each file into a folder then all the chart files will be in one big folder called BSB_ROOT or ENC_ROOT. But OpenCPN does not need all chart files in a single top level directory although you can do this if you like. Also, the downloader does not use these large zip files because there is no point in downloading these big files when only a few charts are updated.
