@@ -1,8 +1,18 @@
 User Documentation for existing OpenCPN users
 
-Existing OpenCPN users will no doubt already have charts and they may wish to have the downloader plugin keep their charts up to date. However, this is entirely optional. The existing behavior of OpenCPN is not affected by this plugin. You can continue to use manually download charts as before.
+The chart downloader plugin is a handy tool that can automatically keep your free charts up to date usually with just one or two clicks of the mouse. No longer do you have to go to a web site, download large .zip files then manually unzip them. The plugin will do all that work for you. A bonus feature is that it only downloads charts that have changed since the last time you udpated chart files which can reduce the amount of data downloaded. This tool is just a way to automatically download charts. It does not change the way OpenCPN works and you don't have to use the plugin. You can manually download charts the same as before.
 
-Below we explain how the downloader works so that you can utilize it to automatically update your charts making it easier to get new charts and to keep them up to date with their online source.
+Existing OpenCPN users will no doubt already have charts and they may wish to have the downloader plugin keep these existing charts up to date. Below we explain how the downloader works so that you can utilize it to automatically update your existing charts making it easier and faster to get new charts and to keep them up to date with their online source.
+
+Below is the plugin preferences dialog. Get to it by **Options > Plugins > Chartdldr > Preferences** after you enable the Chartdldr plugin.
+
+![Preferences]
+(http://tgp-architects.com/chartdldr/02-Preferences.png)
+
+The Default Path to Charts tells the downloader the top level folder where all your new charts are stored. This default path will be used along with any additional folders defined for each chart catalog to define the entire path to new charts. This may seem a little confusing at first so it may be easier to understand with an example.
+
+Let's assume you have entered the Default Path to Charts as C:\USERS\JOHN\CHARTS. If you want to get the chart catalog for NOAA raster charts for region 4 then all charts for this group will be placed in a folder called C:\USERS\JOHN\CHARTS\RNC\US_REGION04. After downloading there will be many folders in this path corresponding to each chart for region 4.
+
 
 ### 1. Settings for "Predefined" Tab Directory Structure
 
@@ -14,8 +24,8 @@ The **"Predefined" Tab** in **Options > Chart Downloader > Add Catalog**
 uses the **"Default Path to Charts"** which is under 
 **Options > Plugins > Chartdldr > Preferences**.
 
-![Preferences]
-(http://tgp-architects.com/chartdldr/02-Preferences.png)
+
+Many users will have their existing charts stored in a folder called BSB_ROOT for raster and ENC_ROOT for vector charts. In the above example there will be no BSB_ROOT folder. So you may be wondering why not. The large .zip files from NOAA have BSB_ROOT or ENC_ROOT as their top level so that it is easier to combine multiple .zip files into a single directory structure. If you unzip each file into a folder then all the chart files will be in one big folder called BSB_ROOT or ENC_ROOT. But OpenCPN does not need all chart files in a single top level directory although you can do this if you like. Also, the downloader does not use these large zip files because there is no point in downloading these big files when only a few charts are updated.
 
 ###2. Existing Users have Two Options
 There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows Users, selection of the **Options > Charts > Chart Downloader Tab > Add Catalog > "Predefined" Tab** option will cause the charts to always be placed in the pathway defined under preferences which is in the form of: 
@@ -93,4 +103,3 @@ If the existing Chart Directory structure is not using
 `C:/Users/[All Users] or [User Name]/opencpn`
 1. It is a good time to organize your Chart Directory now before starting to use Chartdownloader in earnest.
 1. It will save time in the long run.
-
