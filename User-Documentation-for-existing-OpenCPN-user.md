@@ -24,21 +24,27 @@ Many users will have all their existing raster charts stored in one directory ca
 
 If you already have some region 2 charts in a directory called BSB_ROOT and you want to keep them up to date just click on the Browse button or edit the path in **Chart Directory** so that it points to the BSB_ROOT or whatever the directory name where region 2 charts are stored now. Then click OK and you are ready to update your region 2 raster charts.
 
-After clicking OK you will be back at the main plugin screen. Click the button on the right labeled **Update**. This will check your existing charts against the current NOAA region 2 database. Any existing charts that are out of date will be marked with a check box and the status will show **Update available**. Any charts in the NOAA catalog for region 2 not in your chart folder will show status as **New**. The rest will show status **Up to date**
+After clicking OK you will be back at the main plugin screen. Click the button on the right labeled **Update**. This will check your existing charts against the current NOAA region 2 database. Any existing charts that are out of date will be marked with a check box and the status will show **Update available**. Any charts that are not in your chart folder will show status as **New**. The rest will show status **Up to date**
 
 If you want to download all the updated charts click the button at the bottom labeled **Download selected charts**.
 
 If the status shows **New** for every chart you will get a message that no charts were selected for download. In that case you may not have gotten the chart directory right. You can edit the chart directory by clicking the button labeled **Edit...**. This brings up a dialog box similar to the Add Catalog button except you can edit the Name, URL and Chart Directory. Be careful if you change the URL because if the wrong URL is given the chart downloader will not be able to find the NOAA chart catalog. Once you have the Chart Directory correct click OK then **Update** followed by **Download selected charts**. All your existing charts for region 2 charts will be updated to the latest revision.
 
+Once you have downloaded charts go back to **Options > Charts > Chart Files**. Click **Scan Charts and Update Database** checkbox then OK. That will inform OpenCPN about the new charts you have downloaded.
+
 ###2. Existing Users have Two Options
 
-You can keep all your charts in their existing directories (typically two directories called BSB_ROOT and ENC_ROOT) or you can keep each group of charts in separate directories. This latter choice is what the downloader does by default. It puts each new group of charts into a new directory beneath the **Default Path to Charts** in **Preferences**. This makes it easier to define groups of charts in OpenCPN.
+You can keep all your charts updated in their existing directories (typically two directories called BSB_ROOT and ENC_ROOT) or you can keep each group of charts in separate directories. This latter choice is what the downloader does by default. It puts each new group of charts into a new directory beneath the **Default Path to Charts** in **Preferences**. This makes it easier to define groups of charts in OpenCPN.
 
 If you want to keep your charts in their existing directories then when adding each catalog simply change the **Chart Directory** so it points to the BSB_ROOT or ENC_ROOT or whatever directory your chart files are in now. If your existing charts are in two big directories (ENC_ROOT and BSB_ROOT) you may wish to add just the catalogs ALL RNCs and ALL ENCs. Make sure the **Chart Directory** for each one points to the correct root directory (e.g. BSB_ROOT or ENC_ROOT).
+
+If you decide to add chart catalogs in different directories you must inform OpenCPN about each directory. In the **Options > Charts > Chart Files** add each new chart directory using the **Add Directory...** button. You only have to do this once for each new chart directory you create.
 
 That's pretty much all there is to setting up the downloader for existing charts.  Next we look at how to keep your chart catalogs up to date.
 
 Once you have everything set up the way you like there is a one-button update process available. It is labeled **Update All**. This button will update each catalog starting from the first one and then download any updated charts according to the Preferences check boxes. Usually this will be **All updated charts**. If you want to get all new charts automatically with one-button update then select **All new charts** in Preferences too.
+
+**IMPORTANT!! ** Every time you update charts you have to go to the Chart Files tab and select **Scan Charts and Update Database** then clock OK. If you forget to do this OpenCPN may show an old version of some charts. At some time in the future this extra step may be eliminated but until then it is very important.
 
 
 ********************** BELOW HERE NEEDS MORE WORK ************************
