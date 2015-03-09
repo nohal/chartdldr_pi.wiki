@@ -2,7 +2,7 @@ User Documentation for existing OpenCPN users
 
 The chart downloader plugin is a handy tool that can automatically use the internet to keep your free charts up to date. No longer do you have to go to a web site, download large .zip files then manually unzip them. The plugin will do all that work for you. A bonus feature is that it only downloads charts that have changed since the last time you udpated chart files which can reduce the amount of data downloaded. This tool is just a way to automatically download charts. It does not change the way OpenCPN works and you don't have to use the plugin. You can manually download charts the same as before. You must have an internet connection to use the plugin.
 
-Existing OpenCPN users will no doubt already have charts and they may wish to have the downloader plugin keep these existing charts up to date. Below we explain how the downloader works so that you can utilize it to automatically update your existing charts making it easier and faster to get new charts and to keep them up to date.
+Existing OpenCPN users will no doubt already have charts and they may wish to have the downloader plugin keep these existing charts up to date. Below we explain how the downloader works so that you can utilize it to automatically update your existing charts.
 
 ### 1. Settings for "Predefined" Tab Directory Structure
 
@@ -24,11 +24,11 @@ Many users will have all their existing raster charts stored in one directory ca
 
 If you already have some region 2 charts in a directory called BSB_ROOT and you want to keep them up to date just click on the Browse button or edit the path in **Chart Directory** so that it points to the BSB_ROOT or whatever the directory name where region 2 charts are stored now. Then click OK and you are ready to update your region 2 raster charts.
 
-After clicking OK you will be back at the main plugin screen. Click the button on the right labeled **Update**. This will check your existing charts against the current NOAA region 2 database. Any existing charts that are out of date will be marked with a check box and the status will show **Update available**. Any charts that are not in your chart folder will show status as **New**. The rest will show status **Up to date**
+After clicking OK you will be back at the main plugin screen. Click the button on the right labeled **Update**. This will check your existing charts against the current NOAA region 2 database. Any existing charts that are out of date will be marked with a check box and the status will show **Update available**. Any charts that are not in your chart folder will show status as **New**. The rest will show status **Up to date**. If you want to get some new charts scroll through the list of charts. Click the check box of any new charts you would like to see.
 
-If you want to download all the updated charts click the button at the bottom labeled **Download selected charts**.
+Download all the charts with a check box by clicking the button at the bottom labeled **Download selected charts**.
 
-If the status shows **New** for every chart you will get a message that no charts were selected for download. In that case you may not have gotten the chart directory right. You can edit the chart directory by clicking the button labeled **Edit...**. This brings up a dialog box similar to the Add Catalog button except you can edit the Name, URL and Chart Directory. Be careful if you change the URL because if the wrong URL is given the chart downloader will not be able to find the NOAA chart catalog. Once you have the Chart Directory correct click OK then **Update** followed by **Download selected charts**. All your existing charts for region 2 charts will be updated to the latest revision.
+If the status shows **New** for every chart you will may a message that no charts were selected for download. In that case you may not have gotten the chart directory right. You can edit the chart directory by clicking the button labeled **Edit...**. This brings up a dialog box similar to the Add Catalog button except you can edit the Name, URL and Chart Directory. Be careful if you change the URL because if the wrong URL is given the chart downloader will not be able to find the NOAA chart catalog. Once you have the Chart Directory correct click OK then **Update** followed by **Download selected charts**. All your existing charts for region 2 charts will be updated to the latest revision.
 
 Once you have downloaded charts go back to **Options > Charts > Chart Files**. Click **Scan Charts and Update Database** checkbox then OK. That will inform OpenCPN about the new charts you have downloaded.
 
