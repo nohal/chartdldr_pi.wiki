@@ -11,16 +11,18 @@ Below is the plugin preferences dialog. Get to it by **Options > Plugins > Chart
 ![Preferences]
 (http://tgp-architects.com/chartdldr/02-Preferences.png)
 
-The Default Path to Charts tells the downloader the top level folder where all your new charts are stored. This default path will be used along with any additional folders defined for each chart catalog to define the entire path to new charts. This may seem a little confusing at first so it may be easier to understand with an example.
+Most users will want to select both check boxes labeled **All update charts** and **All new charts**. We explain later what these do but for now just turn both check boxes on.
 
-Let's assume you have entered the Default Path to Charts as C:\Users\Dan\Documents\Charts. Then go to the "Predefined" charts  by selecting **Options > Charts > Chart Downloader > Add Catalog** then select the "Predefined" tab. There you will find a tree of predefined chart catalogs. One of these is the **USA - NOAA and Inland Charts > RNC > by Region > Region 02 - Block Island, RI to Canadian Border** and you will see something like this:
+The Default Path to Charts tells the downloader the top level folder where all your new charts are stored. This default path will be used along with any additional folders defined for each chart catalog to define the entire path to new charts. This may seem a little confusing at first so let's look at an example.
+
+Assume you have entered the Default Path to Charts as C:\Users\Dan\Documents\Charts. Then go to the "Predefined" charts tab by selecting **Options > Charts > Chart Downloader > Add Catalog** then select the "Predefined" tab. There you will find a tree of predefined chart catalogs. One of these is the **USA - NOAA and Inland Charts > RNC > by Region > Region 02 - Block Island, RI to Canadian Border** and if you click it you will see something like this:
 
 ![Add New Chart Catalog Source]
 (http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
 
+Many users will have their existing raster charts stored in a folder called BSB_ROOT and vector charts in a folder called ENC_ROOT. In the above example there is be no BSB_ROOT folder and you may be wondering why not. The large .zip files from NOAA have BSB_ROOT or ENC_ROOT as their top level making it easier to combine multiple .zip files into a single directory structure. If you unzip each file into the same folder then all the chart files will be in one big folder called BSB_ROOT or ENC_ROOT. The downloader doesn't use these big zip files to reduce the size of downloads. But if you already have charts in a folder called BSB_ROOT and you want to use that just click on the Browse button or edit the path so that it points to your BSB_ROOT folder where region 2 charts are stored now. Then click OK and you are ready to update your region 2 raster charts.
 
-
-Many users will have their existing charts stored in a folder called BSB_ROOT for raster and ENC_ROOT for vector charts. In the above example there will be no BSB_ROOT folder. So you may be wondering why not. The large .zip files from NOAA have BSB_ROOT or ENC_ROOT as their top level so that it is easier to combine multiple .zip files into a single directory structure. If you unzip each file into a folder then all the chart files will be in one big folder called BSB_ROOT or ENC_ROOT. But OpenCPN does not need all chart files in a single top level directory although you can do this if you like. Also, the downloader does not use these large zip files because there is no point in downloading these big files when only a few charts are updated.
+You can do the same thing for all the other predefined chart catalogs. Usually raster charts are in BSB_ROOT and vector charts are in ENC_ROOT. 
 
 ###2. Existing Users have Two Options
 There are several options for existing users, however the first task is to understand the Automated "Predefined" Directory Structure provided by the ChartDownloader Plugin. Generally, for Windows Users, selection of the **Options > Charts > Chart Downloader Tab > Add Catalog > "Predefined" Tab** option will cause the charts to always be placed in the pathway defined under preferences which is in the form of: 
