@@ -1,108 +1,81 @@
-# User Documentation for New OpenCPN user
+# Basic Usage Instructions
 
-**Purpose:** Chartdldr Plugin provides easy access to free charts available for download from the Internet and helps you keep them up to date. 
+Chartdldr Plugin provides easy access to free charts available for download from the Internet and helps you keep them up to date.
 
-## A Few Concepts
+## A Few Basic Concepts
+
 ### Chart Catalogs
+
 The Chart Downloader relies on catalogs of charts. A catalog is an XML file containing the names of charts along with the most recent chart update date and time together with the Internet address of the actual chart data. Before being able to download any charts we have to configure and download one or more chart catalogs. 
 
 The catalogs are provided by the agencies publishing the charts (NOAA and the Army Corps of Engineers in the USA) and by the [ChartCatalogs](http://chartcatalogs.github.io/) project created by the author of this plugin. When a catalog is loaded the Chart Downloader automatically scans the existing charts on your computer looking for updated or new charts listed in the catalog.
 
 ### Chart Downloader Tab
-After installing and enabling the plugin (refer to the Installation chapter) a new tab is added to the OpenCPN Toolbox, allowing you to manage your chart downloads.
-This is what the plugin looks like when first opened by clicking **Toolbox** > **Charts** > **Chart Downloader**:
 
-![Chart Downloader Tab]
-(http://tgp-architects.com/chartdldr/03-Chart-Downloader-Tab-First-Time.png)
+After installing and enabling the plugin (refer to the Installation chapter) a new tab is added to the OpenCPN Options Toolbox, accessible by clicking on the wrench icon in the toolba, allowing you to manage your chart downloads.
+This is what the plugin looks like when first opened by clicking **Options** > **Charts** > **Chart Downloader**:
+
+![Chart Downloader Tab](http://tgp-architects.com/chartdldr/03-Chart-Downloader-Tab-First-Time.png)
 
 ### Using the Chart Downloader
+
 The screen has two sections.
 The top section is for Chart Catalogs. Some chart sources provide many different catalogs for the same set of charts. For example, in the USA, NOAA provides chart catalogs for each state, region and Coast Guard district as well as the huge complete set. There are also separate catalogs for raster (RNC) and vector (ENC) NOAA charts. The first step in getting new charts is to select the appropriate Chart Catalog, make sure you think first though - having everything is not always the best option to organize your charts, so especially in the US, consider using more smaller catalogs over the one with the complete set of thousands of charts.
 
 ### Adding a chart source
+
 Click the "**Add**" button to get the "**New chart source**" dialog. 
-![Add New Chart Catalog Source]
-(http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
+
+![Add New Chart Catalog Source](http://tgp-architects.com/chartdldr/04-AddNewChartSource-Predefined.png)
 
 There are "**Predefined**" catalogs for all the free chart sources worldwide known at the time of the release of this plugin. The catalogs are organized in a folder structure. Open each folder to see subfolders. Open subfolders to see catalogs. Select any catalog you like by clicking the catalog description. After clicking the catalog the "**Chart Directory**" will be automatically filled in. This is the directory on your computer where the catalog and the charts for this catalog will be downloaded. If the recommended directory is acceptable click "**OK**". Otherwise you can use the "**Browse**" button to browse to another directory where you want the catalog and charts to be kept. Make a note of the Chart Directory as you will need this information later. Once you are happy with the Chart Directory click "**OK**".
+In case you selected a path to save the charts not covered by the current OpenCPN configuration, which would result in the charts not being visible, the plugin shows a warning instructing you what about the need to adjust your settings.
+To make it short, go to the **Chart Files** tab, click on the **Add Directory...** button and browse to the same directory you just configured to store your charts. For more details you should definitely read the relevant [OpenCPN documentation](http://opencpn.org/ocpn/All_About_Charts).
 
-![Please Update Catalog]
-(http://tgp-architects.com/chartdldr/05-PleaseUpdate.png)
+![Please Update Catalog](http://tgp-architects.com/chartdldr/05-PleaseUpdate.png)
+
 Now you will see the Chart Catalog listed in the Catalogs section. Note that it will say (Please update first) under the "**Released**" column. Click the catalog name then click the "**Update**" button. The downloader will retrieve the catalog from the server. After the catalog is saved a list of charts will appear in the lower section. Each chart has a check box. If the box is checked then that chart is scheduled to be downloaded. Depending on the Preferences you selected earlier the boxes will be automatically checked. You can check or uncheck individual charts or use the right mouse button to check and uncheck groups of charts.
 
-![After Update Chart Catalog]
-(http://tgp-architects.com/chartdldr/06-AfterUpdate.png)
-### 4. Download Charts
-Click the "**Download selected charts**" button. Each chart will be downloaded separately. A progress box will pop as each chart is downloaded. If any charts do not download correctly a warning will pop up at the end. Charts that have been downloaded successfully will change from a status of "New" to "Up to Date". Sometimes a slow internet connection will cause a chart not to download and the status will remain the same. You can just click the "**Download selected charts**" button again and any missed charts will be attempted again. 
+### Updating the catalogs
+The US agencies update their catalogs on a standard weekly schedule, related to the Notice to Mariners releases. The catalogs from the ChartCatalogs project are updated occasionally, without any fixed schedule. You should select the chart source and click the **Update** button every once in a while to get the latest chart updates.
 
-![After Download Charts]
-(http://tgp-architects.com/chartdldr/07-AfterDownload.png)
+### Selecting charts for download
+
+You can select the charts to be downloaded by ticking the checkboxes in the list of charts. In case you want to select multiple charts at once, **right-click** in Chart Window will show a context menu, allowing you to "**Select all**" charts,"**Deselect all**" charts, "**Invert selection**",  "**Select updated**" charts and "**Select newly released**" charts. You can configure the plugin to automatically preselect the updated and/or new charts after an update of the chart catalog in the preferences.
+![Chart File Status Selection]
+(http://tgp-architects.com/chartdldr/15-Chart-Status-Selection.png)
+
+### Downloading charts
+
+After selecting the charts for download, click the "**Download selected charts**" button to start downloading the charts. It can be a lengthy progress and a dialog box showing progress will pop as each chart is downloaded. If any charts do not download correctly a warning will pop up at the end. The status of the charts that have been downloaded successfully will change to "Up to Date". Sometimes a slow or flaky Internet connection will cause a chart not to download and the status will remain the same. You can just click the "**Download selected charts**" button again give them a second chance. 
 
 **Chart Folder Tab and Chart Group Tab reminder.**
 A reminder box will pop up to tell you that you have to notify OpenCPN where to find the charts. We'll do that in the next step.
 
-![After Downloading Charts]
-(http://tgp-architects.com/chartdldr/08-AfterDownloading.png)
+### After the download
 
-### 5. Chart Files Tab - Add Directory
-**Chart Files Tab:** is a list of chart directories that directs OpenCPN to scan certain directories, shortening "Scan Entire Chart Database" process. 
+After the charts are downloaded, you have to tell OpenCPN to update it's internal chart database and the plugin will remind you about it with a dialog.
 
-Note: **Options > Charts > Chart Files Tab** is a part of the main OpenCPN Program.
+![After Downloading Charts](http://tgp-architects.com/chartdldr/08-AfterDownloading.png)
 
-After you have downloaded the charts for the catalog then you must tell OpenCPN where to find the charts. To do that make a note of the "**Local path**" to the charts in the "Chart Catalog" section. Then click the "**Chart Files**" tab, then click "**Add Directory ...**" and browse to the same directory where the charts were downloaded. Click "**OK**". OpenCPN will scan all the charts and register them for use. (In a later version of the plugin this step will be done automatically but that requires a change to OpenCPN itself. So for now you have to do this step manually.)  
+For more details you should definitely read the relevant [OpenCPN documentation](http://opencpn.org/ocpn/All_About_Charts).
 
-Click on **Options > Charts > Chart Files Tab**, and "**Add**" your new directories. 
-![Chart Files Tab - Add Directory]
-(http://tgp-architects.com/chartdldr/09-Chart-File.png)
+To make it short, go to **Options** > **Charts** > **Chart Files** tab and tick the **Scan Charts and Update Database** checkbox and when you close the Toolbox using the **OK** button, your newly downloaded charts will be scanned and made available for viewing.
 
-If this is the only catalog you want then you are ready to return back to OpenCPN and start navigating with your new charts. If you want more charts from a different catalog just click the "**Chart Downloader**" tab and add another catalog and get the charts.
+### Checking the downloaded charts
 
-**NOTE: _Be sure to add each Chart Directory to the Chart Files Tab, otherwise OpenCPN will not know where the Charts are located._**
+The button **Show Local Files** on the lower right will open your default file manager in a separate window, which allows you to check files and directories easily.
 
-### 6. Chart Group Tab - Add Group and Select Path
-**Chart Groups:** Allow the user to create and activate specific groups of charts (geographically and by type of chart, ENC, RNC, CM98, etc). When properly setup, use of Chart Groups will speed up panning, zooming and reading of charts, because Opencpn will not have to wade through inactive chart directories and files that are not in the area, chart type or that you do not need at that time.
+![Show local files](http://tgp-architects.com/chartdldr/16-Show-Local-Files.png)
 
-Note: **Options > Charts > Chart Group Tab** is a part of the main OpenCPN Program.
+### The Preferences
 
-Click on **Options > Charts > Chart Group Tab** and "**Add**" a new Chart Group for each geographic or chart type, type the name for the group, and then add the appropriate chart directory(s) to the new group.
-Then when using the charting program you can right mouse click, then select which Chart Group to use.
-![10-Chart-Group]
-(http://tgp-architects.com/chartdldr/10-Chart-Group.png)
-For more information about Chart Directory Tab and Chart Group Tab please see the main OpenCPN Documentation.
+You can customize the behavior of the plugin to certain extent. To access the preferences, select the Chart Downloader plugin on th **Options** > **Plugins** tab and click on the **Preferences** button
 
-### 7. Add New "Predefined Tab" Chart Source
-Select "**Add**" button, a dialog with file directory structure which can be expanded will pop up. Selecting the default "Predefined" Tab will use a predefined directory using the chart destination path set under Preferences.
-![Add New Predefined Chart Source]
-(http://tgp-architects.com/chartdldr/11-Add-New-Predefined-Chart-Source.png)
+![Chartdldr preferences](preferences.png)
 
-### 8. Add or Edit "Custom Tab" Chart Source
-Select "**Add**" button, a dialog with file directory structure which can be expanded will pop up. Selecting the "Custom Tab" will allow use of a custom chart destination directory. After a new "Predefined" Chart Catalog has been entered, it automatically becomes "Custom" allowing editing of the destination chart directory by the user.
-![Add-Edit New Custom Chart Source]
-(http://tgp-architects.com/chartdldr/12-Add-Edit-Custom-Chart-Source.png)
+The **Default Path to Charts** option allows you to set the top directory for all your charts, used to construct the suggested locations for the chart sources you configure.
 
-This reminder notice will appear about updating your Chart Files and adding new chart directories.
-![Add-Edit New Custom Chart Source]
-(http://tgp-architects.com/chartdldr/13-Chart-File-Notice.png)
+The **All updated charts** and **All new charts** checkboxes tell the plugin which charts you want to select for download automatically upon a catalog update.
 
-### 9. Chart File Status Selection
-**Right Mouse Click** in Chart Window will open a selector window with choices for "**Select all**","**Deselect all**", "**Select update**", "**Invert selection**","**Select new**". The user can use these tools as appropriate to select similar status charts for download, update, etc.
-![Chart File Status Selection]
-(http://tgp-architects.com/chartdldr/15-Chart-Status-Selection.png)
-
-### 10. Show Local Files Button
-The button **Show Local Files** on the lower left has been pressed to cause the Destination Folder to open in a separate window, which allows the user to check files and directories easily.
-![Show local files]
-(http://tgp-architects.com/chartdldr/16-Show-Local-Files.png)
-
-### 11. Suggestions:
-When downloading, if there is a chart which fails, uncheck it, download and then try downloading the problem chart.
-
-## Customizing the plugin behavior
-**Default Path to Charts:** 
-
-![Preferences](http://tgp-architects.com/chartdldr/02-Preferences.png)
-
-The first option controls the location of downloaded charts. The Chart Downloader will by default recommend a chart location under your Documents location, which should be fine for most users, as the "Default Path to Charts" option. If you are not fine with the default, use the Browse button to select any path where your downloaded charts will be stored. OpenCPN does not care where you put your charts but you have to tell it where they are. So it important to remember what path you have selected as "Default Path to Charts" as you will need this information after downloading charts.
-
-
-The options to automatically select "All updated charts" and "All new charts" means that during the automatic scan any new or updated charts will be automatically flagged for downloading. Usually you want to select both of these options. If necessary you can change them later by returning to Options > Plugins > Chart Downloader.
+The **Allow bulk update of all configured chart sources and charts** checkbox adds a new button to the chart downloader tab, allowing you to update and download all the charts you are managing using the plugin with a single click. The behavior of this function depends on the forementioned checkboxes - either it downloads only new or updated charts or both.
