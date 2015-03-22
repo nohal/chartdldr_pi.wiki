@@ -1,4 +1,4 @@
-####**Where do I keep my charts ?**  (Proposed Changes)
+#### Where do I keep my charts ?  (Proposed Changes)
 OpenCPN Documentation under **"Installing Charts"**
 
 The installation tells you to go to the **Options->Charts->Chart Files tab** to install charts.
