@@ -17,7 +17,7 @@ Charts top level folder
       |-Another area
       |-Yet another are
 ```
-By default the plugin places all your chart bellow `<Your documents folder>\Charts`. In case you don't like the location, you can change it in the plugin preferences dialog. Get to it by **Options** > **Plugins** > *ChartDownloader* > *Preferences** after you enable the plugin.
+By default the plugin places all your chart bellow `<Your documents folder>\Charts`. In case you don't like the location, you can change it in the plugin preferences dialog. Get to it by **Options** > **Plugins** > **ChartDownloader** > **Preferences** after you enable the plugin.
 
 ![Preferences](preferences.png)
 
